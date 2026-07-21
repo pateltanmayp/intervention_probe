@@ -1,0 +1,198 @@
+Discriminator pipeline log
+config: {"model": "Hunyuan-standard-Vision", "sampling_interval": 1.0, "context_size": 5, "output_base_dir": "output", "skip_vlm": false}
+video: /home/clear/openpi/data/libero/videos_libero_10/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44.mp4
+task: put the silver bowl in the bottom drawer of the cabinet and close it
+model: Hunyuan-standard-Vision
+sampling_interval_sec: 1.0
+context_size: 5
+num_batches: 48
+[batch 1/48] t=2.0s  frames=[0.0, 1.0, 2.0, 3.0, 4.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00000_t0.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00004_t4.0s.jpg']
+  observation: No action observed. The robot is stationary and no objects are being manipulated.
+  reasoning:   At t=2.0s, the scene remains identical to the previous frames. The robot has not moved or interacted with any objects.
+  raw_response: {
+  "frames": [
+    {
+      "confidence": 0,
+      "observation": "No action observed. The robot is stationary and no objects are being manipulated.",
+      "reasoning": "At t=0.0s, the robot and objects are static. There is no indication of any movement or manipulation."
+    },
+    {
+      "confidence": 0,
+      "observation": "No action observed. The robot is stationary and no objects are being manipulated.",
+      "reasoning": "At t=1.0s, the scene remains unchanged from t=0.0s. The robot is still stationary."
+    },
+    {
+      "confidence": 0,
+      "observation": "No action observed. The robot is stationary and no objects are being manipulated.",
+      "reasoning": "At t=2.0s, the scene remains identical to the previous frames. The robot has not moved or interacted with any objects."
+    },
+    {
+      "confidence": 0,
+      "observation": "No action observed. The robot is stationary and no objects are being manipulated.",
+      "reasoning": "At t=3.0s, the scene continues to show no change. The robot remains stationary."
+    },
+    {
+      "confidence": 0,
+      "observation": "No action observed. The robot is stationary and no objects are being manipulated.",
+      "reasoning": "At t=4.0s, the scene is consistent with the previous frames. The robot has not performed any actions such as putting the silver bowl in the drawer."
+    }
+  ]
+}
+
+[batch 2/48] t=3.0s  frames=[1.0, 2.0, 3.0, 4.0, 5.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00005_t5.0s.jpg']
+  observation: 机器人仍未开始移动
+  reasoning:   机器人位置没有变化，仍然处于初始位置或轻微移动但未完成任务。
+  raw_response: {
+  "frames": [
+    {
+      "t": 1.0,
+      "confidence": 0,
+      "observation": "机器人还未开始移动",
+      "reasoning": "机器人处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "t": 2.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动",
+      "reasoning": "机器人位置没有变化，仍然处于初始位置。"
+    },
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动",
+      "reasoning": "机器人位置没有变化，仍然处于初始位置或轻微移动但未完成任务。"
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动或调整位置",
+      "reasoning": "机器人位置或姿态可能有轻微变化，但仍未见将碗放入抽屉的动作。"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人仍未完成任务",
+      "reasoning": "机器人虽然可能有所移动，但仍未见将碗放入抽屉或关闭抽屉的动作。"
+    }
+  ]
+}
+
+[batch 3/48] t=4.0s  frames=[2.0, 3.0, 4.0, 5.0, 6.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00006_t6.0s.jpg']
+  observation: 机器人可能开始移动或接近物品，但仍未明确抓取任何物品。
+  reasoning:   机器人位置或姿态可能有微小变化，但仍未见抓取动作。
+  raw_response: {
+  "frames": [
+    {
+      "t": 2.0,
+      "confidence": 0,
+      "observation": "机器人还未开始移动或抓取任何物品。",
+      "reasoning": "机器人处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或抓取任何物品。",
+      "reasoning": "机器人位置没有变化，动作未开始。"
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动或接近物品，但仍未明确抓取任何物品。",
+      "reasoning": "机器人位置或姿态可能有微小变化，但仍未见抓取动作。"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人可能正在接近或准备抓取物品，但仍未明确抓取任何物品。",
+      "reasoning": "机器人姿态可能有进一步变化，但仍未见明确抓取动作。"
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人仍未抓取到任何物品或将其放入抽屉。",
+      "reasoning": "机器人姿态或位置可能有变化，但仍未完成任务。"
+    }
+  ]
+}
+
+[batch 4/48] t=5.0s  frames=[3.0, 4.0, 5.0, 6.0, 7.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00007_t7.0s.jpg']
+  observation: Robot is still above the table and not near the drawer or bowl.
+  reasoning:   No action towards the drawer or bowl is observed.
+  raw_response: {
+  "frames": [
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "Robot is positioned above the table but not near any drawers or bowls.",
+      "reasoning": "No action towards the drawer or bowl is observed."
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "Robot's position has slightly changed, but still not near any drawers or bowls.",
+      "reasoning": "No action towards the drawer or bowl is observed."
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "Robot is still above the table and not near the drawer or bowl.",
+      "reasoning": "No action towards the drawer or bowl is observed."
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "Robot appears to be moving towards the cans, but not towards the drawer.",
+      "reasoning": "No action towards the drawer or bowl is observed."
+    },
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "Robot is still near the cans and not near the drawer.",
+      "reasoning": "No action towards the drawer or bowl is observed."
+    }
+  ]
+}
+
+[batch 5/48] t=6.0s  frames=[4.0, 5.0, 6.0, 7.0, 8.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_failure_44/frames/frame_00008_t8.0s.jpg']
+  observation: Robot's position is still similar to previous frames, without any indication of picking up or placing the silver bowl.
+  reasoning:   No action towards the cabinet or the silver bowl is observed.
+  raw_response: {
+  "frames": [
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "Robot is positioned above the table with objects nearby but not interacting with any specific object.",
+      "reasoning": "No action towards the cabinet or the silver bowl is observed."
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "Robot's position appears similar to frame 4, still not interacting with the cabinet or the silver bowl.",
+      "reasoning": "No significant change in robot's position or action."
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "Robot's position is still similar to previous frames, without any indication of picking up or placing the silver bowl.",
+      "reasoning": "No action towards the cabinet or the silver bowl is observed."
+    },
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "Robot appears to be moving or adjusting position, but still not interacting with the cabinet or the silver bowl.",
+      "reasoning": "While there is some movement, it does not seem to be directed towards the task."
+    },
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "Robot has moved some objects around, but the silver bowl is not in the cabinet, and the task has not been completed.",
+      "reasoning": "虽然有一些物体被移动，但银碗并未放入柜子里，任务尚未完成。"
+    }
+  ]
+}
+

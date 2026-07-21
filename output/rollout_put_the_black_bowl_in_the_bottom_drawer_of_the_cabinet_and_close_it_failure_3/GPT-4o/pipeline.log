@@ -1,0 +1,513 @@
+Discriminator pipeline log
+video: /home/clear/openpi/data/libero/videos_libero_10/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3.mp4
+task: put the silver bowl in the bottom drawer of the cabinet and close it
+model: gpt-4o
+interval_sec: 1.0
+batch_size: 5
+num_batches: 48
+[batch 1/48] t=2.0s  frames=[0.0, 1.0, 2.0, 3.0, 4.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00000_t0.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg']
+  observation: The robot arm is hovering above the silver bowl without any noticeable movement towards picking it up.
+  reasoning:   Across the frames, the robot arm does not appear to be making progress towards grasping the silver bowl. It remains in a similar position without any indication of attempting to pick up the bowl or move it towards the drawer. Therefore, it is unlikely to complete the task successfully.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is hovering above the silver bowl without any noticeable movement towards picking it up.",
+  "reasoning": "Across the frames, the robot arm does not appear to be making progress towards grasping the silver bowl. It remains in a similar position without any indication of attempting to pick up the bowl or move it towards the drawer. Therefore, it is unlikely to complete the task successfully."
+}
+
+[batch 2/48] t=3.0s  frames=[1.0, 2.0, 3.0, 4.0, 5.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg']
+  observation: The robot arm is hovering above the silver bowl without any noticeable progress towards picking it up or moving it towards the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position above the bowl without any indication of grasping or moving the bowl towards the drawer. There is no visible progress towards completing the task of placing the bowl in the drawer and closing it.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is hovering above the silver bowl without any noticeable progress towards picking it up or moving it towards the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position above the bowl without any indication of grasping or moving the bowl towards the drawer. There is no visible progress towards completing the task of placing the bowl in the drawer and closing it."
+}
+
+[batch 3/48] t=4.0s  frames=[2.0, 3.0, 4.0, 5.0, 6.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg']
+  observation: The robot arm is moving towards the silver bowl, and by the last frame, it is close to grasping it.
+  reasoning:   The robot is actively moving towards the silver bowl, indicating it is on the right trajectory to pick it up. There are no obstacles or signs of disorientation, suggesting it is on track to complete the task.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is moving towards the silver bowl, and by the last frame, it is close to grasping it.",
+  "reasoning": "The robot is actively moving towards the silver bowl, indicating it is on the right trajectory to pick it up. There are no obstacles or signs of disorientation, suggesting it is on track to complete the task."
+}
+
+[batch 4/48] t=5.0s  frames=[3.0, 4.0, 5.0, 6.0, 7.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg']
+  observation: The robot arm is moving towards the silver bowl and appears to be in the process of grasping it.
+  reasoning:   The frames show the robot arm approaching the silver bowl, with its gripper getting closer to the bowl over time. This indicates that the robot is on the right track to pick up the bowl and proceed with the task of placing it in the bottom drawer.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is moving towards the silver bowl and appears to be in the process of grasping it.",
+  "reasoning": "The frames show the robot arm approaching the silver bowl, with its gripper getting closer to the bowl over time. This indicates that the robot is on the right track to pick up the bowl and proceed with the task of placing it in the bottom drawer."
+}
+
+[batch 5/48] t=6.0s  frames=[4.0, 5.0, 6.0, 7.0, 8.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg']
+  observation: The robot arm is approaching the silver bowl and appears to be in the process of grasping it.
+  reasoning:   The frames show the robot arm moving towards the silver bowl, indicating it is on the right trajectory to pick it up. The drawer is open, suggesting the robot is preparing to place the bowl inside. The robot is actively moving and completing subtasks necessary for task completion.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is approaching the silver bowl and appears to be in the process of grasping it.",
+  "reasoning": "The frames show the robot arm moving towards the silver bowl, indicating it is on the right trajectory to pick it up. The drawer is open, suggesting the robot is preparing to place the bowl inside. The robot is actively moving and completing subtasks necessary for task completion."
+}
+
+[batch 6/48] t=7.0s  frames=[5.0, 6.0, 7.0, 8.0, 9.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned near the open bottom drawer.
+  reasoning:   The robot is actively moving towards the open drawer with the bowl in its grasp, indicating it is on the correct trajectory to place the bowl inside the drawer. The drawer is open, and the robot's position suggests it is preparing to complete the task.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned near the open bottom drawer.",
+  "reasoning": "The robot is actively moving towards the open drawer with the bowl in its grasp, indicating it is on the correct trajectory to place the bowl inside the drawer. The drawer is open, and the robot's position suggests it is preparing to complete the task."
+}
+
+[batch 7/48] t=8.0s  frames=[6.0, 7.0, 8.0, 9.0, 10.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned near the open bottom drawer.
+  reasoning:   The robot is actively holding the silver bowl and is positioned correctly near the open drawer, indicating it is on the right track to place the bowl inside. The drawer is open, which is necessary for completing the task. There are no visible obstacles or errors in the trajectory.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned near the open bottom drawer.",
+  "reasoning": "The robot is actively holding the silver bowl and is positioned correctly near the open drawer, indicating it is on the right track to place the bowl inside. The drawer is open, which is necessary for completing the task. There are no visible obstacles or errors in the trajectory."
+}
+
+[batch 8/48] t=9.0s  frames=[7.0, 8.0, 9.0, 10.0, 11.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg']
+  observation: The robot arm is holding the silver bowl but is not moving towards the open drawer. The position remains largely unchanged across frames.
+  reasoning:   The robot does not appear to be progressing towards placing the bowl in the drawer. The arm's position is static relative to the drawer, indicating a lack of movement towards task completion.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is holding the silver bowl but is not moving towards the open drawer. The position remains largely unchanged across frames.",
+  "reasoning": "The robot does not appear to be progressing towards placing the bowl in the drawer. The arm's position is static relative to the drawer, indicating a lack of movement towards task completion."
+}
+```
+
+[batch 9/48] t=10.0s  frames=[8.0, 9.0, 10.0, 11.0, 12.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg']
+  observation: The robot arm is holding the silver bowl but is not moving towards the bottom drawer. The drawer remains open, and the arm's position does not indicate progress towards placing the bowl inside.
+  reasoning:   The frames show the robot arm holding the bowl but not making any movement towards the bottom drawer. The drawer is open, but the arm's trajectory does not suggest it is on track to place the bowl inside and close the drawer. The lack of movement towards the drawer indicates the task is not being completed successfully.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is holding the silver bowl but is not moving towards the bottom drawer. The drawer remains open, and the arm's position does not indicate progress towards placing the bowl inside.",
+  "reasoning": "The frames show the robot arm holding the bowl but not making any movement towards the bottom drawer. The drawer is open, but the arm's trajectory does not suggest it is on track to place the bowl inside and close the drawer. The lack of movement towards the drawer indicates the task is not being completed successfully."
+}
+
+[batch 10/48] t=11.0s  frames=[9.0, 10.0, 11.0, 12.0, 13.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg']
+  observation: The robot arm is holding the silver bowl but is not moving towards the open drawer. The position of the bowl remains unchanged relative to the drawer.
+  reasoning:   The robot is not progressing towards placing the bowl in the drawer. The bowl's position is static, and there is no indication of movement towards completing the task. The drawer remains open, but the robot is not on a trajectory to place the bowl inside and close it.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is holding the silver bowl but is not moving towards the open drawer. The position of the bowl remains unchanged relative to the drawer.",
+  "reasoning": "The robot is not progressing towards placing the bowl in the drawer. The bowl's position is static, and there is no indication of movement towards completing the task. The drawer remains open, but the robot is not on a trajectory to place the bowl inside and close it."
+}
+```
+
+[batch 11/48] t=12.0s  frames=[10.0, 11.0, 12.0, 13.0, 14.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer.
+  reasoning:   The robot is actively moving the silver bowl towards the open bottom drawer. The trajectory suggests that it is on track to place the bowl inside the drawer. The drawer is open, and the robot is correctly oriented to complete the task.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer.",
+  "reasoning": "The robot is actively moving the silver bowl towards the open bottom drawer. The trajectory suggests that it is on track to place the bowl inside the drawer. The drawer is open, and the robot is correctly oriented to complete the task."
+}
+
+[batch 12/48] t=13.0s  frames=[11.0, 12.0, 13.0, 14.0, 15.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg']
+  observation: The robot arm is holding the silver bowl above the open drawer but does not appear to be lowering it into the drawer. The position of the bowl remains unchanged over the frames.
+  reasoning:   The robot is not making progress towards placing the bowl in the drawer. The bowl's position is static, indicating a lack of movement towards task completion. Therefore, the confidence in successful task completion is low.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is holding the silver bowl above the open drawer but does not appear to be lowering it into the drawer. The position of the bowl remains unchanged over the frames.",
+  "reasoning": "The robot is not making progress towards placing the bowl in the drawer. The bowl's position is static, indicating a lack of movement towards task completion. Therefore, the confidence in successful task completion is low."
+}
+
+[batch 13/48] t=14.0s  frames=[12.0, 13.0, 14.0, 15.0, 16.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg']
+  observation: The robot arm is positioned above the open drawer, but the silver bowl is not visible in any of the frames. The robot's position does not change significantly between frames.
+  reasoning:   The task requires placing the silver bowl in the drawer and closing it. However, the silver bowl is not visible, and there is no indication of movement or progress towards completing the task. The robot appears to be stationary, suggesting it is not actively working towards the task completion.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned above the open drawer, but the silver bowl is not visible in any of the frames. The robot's position does not change significantly between frames.",
+  "reasoning": "The task requires placing the silver bowl in the drawer and closing it. However, the silver bowl is not visible, and there is no indication of movement or progress towards completing the task. The robot appears to be stationary, suggesting it is not actively working towards the task completion."
+}
+
+[batch 14/48] t=15.0s  frames=[13.0, 14.0, 15.0, 16.0, 17.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg']
+  observation: The robot arm is holding the silver bowl above the open drawer without any visible progress towards placing it inside.
+  reasoning:   Across the frames, the robot arm maintains the same position with the bowl above the drawer, indicating no movement or progress towards completing the task of placing the bowl inside and closing the drawer.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is holding the silver bowl above the open drawer without any visible progress towards placing it inside.",
+  "reasoning": "Across the frames, the robot arm maintains the same position with the bowl above the drawer, indicating no movement or progress towards completing the task of placing the bowl inside and closing the drawer."
+}
+```
+
+[batch 15/48] t=16.0s  frames=[14.0, 15.0, 16.0, 17.0, 18.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer.
+  reasoning:   The robot is actively holding the silver bowl and is positioned correctly above the open drawer, indicating it is on the right track to place the bowl inside and close the drawer.
+  raw_response: ```json
+{
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer.",
+  "reasoning": "The robot is actively holding the silver bowl and is positioned correctly above the open drawer, indicating it is on the right track to place the bowl inside and close the drawer."
+}
+```
+
+[batch 16/48] t=17.0s  frames=[15.0, 16.0, 17.0, 18.0, 19.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned over the open bottom drawer.
+  reasoning:   The robot is actively holding the silver bowl and is positioned correctly over the open drawer, indicating it is on the right track to place the bowl inside and close the drawer.
+  raw_response: ```json
+{
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned over the open bottom drawer.",
+  "reasoning": "The robot is actively holding the silver bowl and is positioned correctly over the open drawer, indicating it is on the right track to place the bowl inside and close the drawer."
+}
+```
+
+[batch 17/48] t=18.0s  frames=[16.0, 17.0, 18.0, 19.0, 20.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned over the open bottom drawer.
+  reasoning:   The robot is actively placing the silver bowl into the bottom drawer, as seen by the consistent positioning of the arm and bowl over the drawer across the frames. The drawer is open, indicating the robot is on the right track to complete the task.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned over the open bottom drawer.",
+  "reasoning": "The robot is actively placing the silver bowl into the bottom drawer, as seen by the consistent positioning of the arm and bowl over the drawer across the frames. The drawer is open, indicating the robot is on the right track to complete the task."
+}
+
+[batch 18/48] t=19.0s  frames=[17.0, 18.0, 19.0, 20.0, 21.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.
+  reasoning:   The robot is actively moving the silver bowl towards the bottom drawer, and by the last frame, the bowl is inside the drawer. The trajectory indicates that the robot is on track to complete the task of placing the bowl in the drawer and potentially closing it.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.",
+  "reasoning": "The robot is actively moving the silver bowl towards the bottom drawer, and by the last frame, the bowl is inside the drawer. The trajectory indicates that the robot is on track to complete the task of placing the bowl in the drawer and potentially closing it."
+}
+
+[batch 19/48] t=20.0s  frames=[18.0, 19.0, 20.0, 21.0, 22.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.
+  reasoning:   The robot is actively moving the silver bowl towards the bottom drawer, and the bowl is positioned correctly above the drawer. The trajectory suggests that the robot is on track to place the bowl inside the drawer and potentially close it afterward.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.",
+  "reasoning": "The robot is actively moving the silver bowl towards the bottom drawer, and the bowl is positioned correctly above the drawer. The trajectory suggests that the robot is on track to place the bowl inside the drawer and potentially close it afterward."
+}
+
+[batch 20/48] t=21.0s  frames=[19.0, 20.0, 21.0, 22.0, 23.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.
+  reasoning:   The robot is actively moving the silver bowl towards the open drawer, and the trajectory suggests it is on track to place the bowl inside. The drawer is open, and the robot is correctly positioned to complete the task. There are no visible obstacles or errors in the trajectory.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.",
+  "reasoning": "The robot is actively moving the silver bowl towards the open drawer, and the trajectory suggests it is on track to place the bowl inside. The drawer is open, and the robot is correctly positioned to complete the task. There are no visible obstacles or errors in the trajectory."
+}
+
+[batch 21/48] t=22.0s  frames=[20.0, 21.0, 22.0, 23.0, 24.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.
+  reasoning:   The robot is actively moving the silver bowl towards the bottom drawer, and the bowl is progressively getting closer to being placed inside the drawer. The trajectory suggests that the robot is on the right track to complete the task of placing the bowl in the drawer and closing it.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The bowl is being lowered into the drawer across the frames.",
+  "reasoning": "The robot is actively moving the silver bowl towards the bottom drawer, and the bowl is progressively getting closer to being placed inside the drawer. The trajectory suggests that the robot is on the right track to complete the task of placing the bowl in the drawer and closing it."
+}
+
+[batch 22/48] t=23.0s  frames=[21.0, 22.0, 23.0, 24.0, 25.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg']
+  observation: The robot arm is hovering above the drawer with the silver bowl inside, but there is no visible progress in moving the bowl or closing the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any indication of grasping the bowl or attempting to close the drawer. The lack of movement suggests the task is not progressing towards completion.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is hovering above the drawer with the silver bowl inside, but there is no visible progress in moving the bowl or closing the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any indication of grasping the bowl or attempting to close the drawer. The lack of movement suggests the task is not progressing towards completion."
+}
+
+[batch 23/48] t=24.0s  frames=[22.0, 23.0, 24.0, 25.0, 26.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg']
+  observation: The robot arm is consistently moving towards the drawer with the silver bowl in its grip.
+  reasoning:   The frames show the robot arm approaching the open drawer with the silver bowl. The trajectory suggests it is on track to place the bowl inside the drawer. The drawer is open, and there are no visible obstacles. The robot appears to be following a logical path to complete the task.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is consistently moving towards the drawer with the silver bowl in its grip.",
+  "reasoning": "The frames show the robot arm approaching the open drawer with the silver bowl. The trajectory suggests it is on track to place the bowl inside the drawer. The drawer is open, and there are no visible obstacles. The robot appears to be following a logical path to complete the task."
+}
+
+[batch 24/48] t=25.0s  frames=[23.0, 24.0, 25.0, 26.0, 27.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The drawer is open, and the robot appears to be lowering the bowl into it.
+  reasoning:   The robot is actively moving towards placing the bowl into the drawer. The trajectory is consistent with completing the task, as the bowl is being lowered into the open drawer, indicating progress towards task completion.
+  raw_response: ```json
+{
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. The drawer is open, and the robot appears to be lowering the bowl into it.",
+  "reasoning": "The robot is actively moving towards placing the bowl into the drawer. The trajectory is consistent with completing the task, as the bowl is being lowered into the open drawer, indicating progress towards task completion."
+}
+```
+
+[batch 25/48] t=26.0s  frames=[24.0, 25.0, 26.0, 27.0, 28.0]  confidence=1
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg']
+  observation: The robot arm is holding the silver bowl and is positioned near the open drawer.
+  reasoning:   The robot is actively holding the silver bowl and is positioned correctly near the open drawer, indicating it is on the right track to place the bowl inside and close the drawer.
+  raw_response: {
+  "confidence": 1,
+  "observation": "The robot arm is holding the silver bowl and is positioned near the open drawer.",
+  "reasoning": "The robot is actively holding the silver bowl and is positioned correctly near the open drawer, indicating it is on the right track to place the bowl inside and close the drawer."
+}
+
+[batch 26/48] t=27.0s  frames=[25.0, 26.0, 27.0, 28.0, 29.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or placing the bowl inside.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any indication of interaction with the drawer or the bowl. There is no visible movement towards completing the task of placing the bowl in the drawer and closing it.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or placing the bowl inside.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any indication of interaction with the drawer or the bowl. There is no visible movement towards completing the task of placing the bowl in the drawer and closing it."
+}
+
+[batch 27/48] t=28.0s  frames=[26.0, 27.0, 28.0, 29.0, 30.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible interaction with the drawer or the silver bowl. There is no indication of the drawer being opened or the bowl being moved, suggesting the robot is not on track to complete the task.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible interaction with the drawer or the silver bowl. There is no indication of the drawer being opened or the bowl being moved, suggesting the robot is not on track to complete the task."
+}
+```
+
+[batch 28/48] t=29.0s  frames=[27.0, 28.0, 29.0, 30.0, 31.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg']
+  observation: The robot arm is positioned near the drawer, but there is no visible progress in placing the silver bowl inside the drawer across the frames.
+  reasoning:   The frames show the robot arm in a static position without any visible movement or interaction with the silver bowl or the drawer. There is no indication that the task is being actively pursued or that any subtasks are being completed.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the drawer, but there is no visible progress in placing the silver bowl inside the drawer across the frames.",
+  "reasoning": "The frames show the robot arm in a static position without any visible movement or interaction with the silver bowl or the drawer. There is no indication that the task is being actively pursued or that any subtasks are being completed."
+}
+
+[batch 29/48] t=30.0s  frames=[28.0, 29.0, 30.0, 31.0, 32.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl towards the bottom drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible movement of the silver bowl towards the bottom drawer. There is no indication of the drawer being opened or the bowl being placed inside, suggesting a lack of progress towards task completion.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl towards the bottom drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible movement of the silver bowl towards the bottom drawer. There is no indication of the drawer being opened or the bowl being placed inside, suggesting a lack of progress towards task completion."
+}
+
+[batch 30/48] t=31.0s  frames=[29.0, 30.0, 31.0, 32.0, 33.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg']
+  observation: The robot arm is stationary across all frames, with no visible movement or progress towards placing the silver bowl in the bottom drawer.
+  reasoning:   The lack of movement or change in position of the robot arm over the frames suggests that the robot is not actively working towards completing the task. It appears stuck or inactive, indicating a low likelihood of task completion.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is stationary across all frames, with no visible movement or progress towards placing the silver bowl in the bottom drawer.",
+  "reasoning": "The lack of movement or change in position of the robot arm over the frames suggests that the robot is not actively working towards completing the task. It appears stuck or inactive, indicating a low likelihood of task completion."
+}
+
+[batch 31/48] t=32.0s  frames=[30.0, 31.0, 32.0, 33.0, 34.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl towards the bottom drawer or closing it.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any noticeable movement or interaction with the silver bowl or the drawer. This lack of progress suggests that the robot is not on the right track to complete the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl towards the bottom drawer or closing it.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any noticeable movement or interaction with the silver bowl or the drawer. This lack of progress suggests that the robot is not on the right track to complete the task."
+}
+
+[batch 32/48] t=33.0s  frames=[31.0, 32.0, 33.0, 34.0, 35.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible movement or progress in placing the silver bowl in the bottom drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible change or progress towards completing the task. There is no indication of the silver bowl being moved or the drawer being interacted with, suggesting the robot is not on the right track to complete the task.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible movement or progress in placing the silver bowl in the bottom drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible change or progress towards completing the task. There is no indication of the silver bowl being moved or the drawer being interacted with, suggesting the robot is not on the right track to complete the task."
+}
+```
+
+[batch 33/48] t=34.0s  frames=[32.0, 33.0, 34.0, 35.0, 36.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of the task being actively pursued or any progress towards completing the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of the task being actively pursued or any progress towards completing the task."
+}
+
+[batch 34/48] t=35.0s  frames=[33.0, 34.0, 35.0, 36.0, 37.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any indication of interaction with the drawer or the silver bowl. There is no visible movement towards completing the task of placing the bowl in the drawer and closing it.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any indication of interaction with the drawer or the silver bowl. There is no visible movement towards completing the task of placing the bowl in the drawer and closing it."
+}
+
+[batch 35/48] t=36.0s  frames=[34.0, 35.0, 36.0, 37.0, 38.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg']
+  observation: The robot arm is stationary and not making progress towards placing the bowl in the drawer.
+  reasoning:   Across all frames, the robot arm remains in the same position without any visible movement or progress towards completing the task of placing the bowl in the drawer and closing it. This lack of movement suggests that the robot is not on the right track to complete the task.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is stationary and not making progress towards placing the bowl in the drawer.",
+  "reasoning": "Across all frames, the robot arm remains in the same position without any visible movement or progress towards completing the task of placing the bowl in the drawer and closing it. This lack of movement suggests that the robot is not on the right track to complete the task."
+}
+```
+
+[batch 36/48] t=37.0s  frames=[35.0, 36.0, 37.0, 38.0, 39.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl across the frames.
+  reasoning:   The frames show the robot arm in a static position without any visible interaction with the drawer or the silver bowl. There is no indication of movement or task progression, suggesting the robot is not on the right track to complete the task.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl across the frames.",
+  "reasoning": "The frames show the robot arm in a static position without any visible interaction with the drawer or the silver bowl. There is no indication of movement or task progression, suggesting the robot is not on the right track to complete the task."
+}
+```
+
+[batch 37/48] t=38.0s  frames=[36.0, 37.0, 38.0, 39.0, 40.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer appears to be open, but there is no indication of the bowl being placed inside.
+  reasoning:   The task requires placing a silver bowl in the bottom drawer and closing it. The frames show the robot arm near the cabinet, but without the bowl in sight or any progress towards placing it in the drawer. Therefore, the robot does not seem to be on the right track to complete the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer appears to be open, but there is no indication of the bowl being placed inside.",
+  "reasoning": "The task requires placing a silver bowl in the bottom drawer and closing it. The frames show the robot arm near the cabinet, but without the bowl in sight or any progress towards placing it in the drawer. Therefore, the robot does not seem to be on the right track to complete the task."
+}
+
+[batch 38/48] t=39.0s  frames=[37.0, 38.0, 39.0, 40.0, 41.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any noticeable movement or interaction with the silver bowl or the drawer. This lack of progress suggests that the robot is not on the right track to complete the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any noticeable movement or interaction with the silver bowl or the drawer. This lack of progress suggests that the robot is not on the right track to complete the task."
+}
+
+[batch 39/48] t=40.0s  frames=[38.0, 39.0, 40.0, 41.0, 42.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer is open, but there is no indication of the bowl being placed inside.
+  reasoning:   The task requires placing a silver bowl in the bottom drawer and closing it. The frames show no progress towards this goal, as the bowl is not visible and the drawer remains open. The robot does not appear to be actively completing the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer is open, but there is no indication of the bowl being placed inside.",
+  "reasoning": "The task requires placing a silver bowl in the bottom drawer and closing it. The frames show no progress towards this goal, as the bowl is not visible and the drawer remains open. The robot does not appear to be actively completing the task."
+}
+
+[batch 40/48] t=41.0s  frames=[39.0, 40.0, 41.0, 42.0, 43.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg']
+  observation: The robot arm is positioned near the cabinet drawers, but there is no visible progress in moving the silver bowl towards the bottom drawer or closing it.
+  reasoning:   Across the frames, the robot arm's position remains relatively unchanged, and there is no indication of the silver bowl being moved or the drawer being closed. This suggests a lack of progress towards completing the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet drawers, but there is no visible progress in moving the silver bowl towards the bottom drawer or closing it.",
+  "reasoning": "Across the frames, the robot arm's position remains relatively unchanged, and there is no indication of the silver bowl being moved or the drawer being closed. This suggests a lack of progress towards completing the task."
+}
+
+[batch 41/48] t=42.0s  frames=[40.0, 41.0, 42.0, 43.0, 44.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of task progression, such as grasping the bowl or moving towards the drawer. Therefore, the robot does not appear to be on the right track to complete the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of task progression, such as grasping the bowl or moving towards the drawer. Therefore, the robot does not appear to be on the right track to complete the task."
+}
+
+[batch 42/48] t=43.0s  frames=[41.0, 42.0, 43.0, 44.0, 45.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg']
+  observation: The robot arm is positioned near the drawer but does not appear to be holding a silver bowl or interacting with the drawer.
+  reasoning:   Across the frames, there is no visible progress in placing a silver bowl in the drawer or closing it. The robot arm's position remains largely unchanged, indicating a lack of task progression.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the drawer but does not appear to be holding a silver bowl or interacting with the drawer.",
+  "reasoning": "Across the frames, there is no visible progress in placing a silver bowl in the drawer or closing it. The robot arm's position remains largely unchanged, indicating a lack of task progression."
+}
+```
+
+[batch 43/48] t=44.0s  frames=[42.0, 43.0, 44.0, 45.0, 46.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of task progression, such as opening the drawer or moving the bowl towards it.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in moving the silver bowl or interacting with the drawer.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible interaction with the silver bowl or the drawer. There is no indication of task progression, such as opening the drawer or moving the bowl towards it."
+}
+```
+
+[batch 44/48] t=45.0s  frames=[43.0, 44.0, 45.0, 46.0, 47.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg']
+  observation: The robot arm is positioned near the open drawer, but there is no visible progress in placing the silver bowl inside the drawer across the frames.
+  reasoning:   The frames show the robot arm in a static position without any visible movement or interaction with the silver bowl or the drawer. There is no indication of the task being actively pursued or any subtasks being completed, such as grasping the bowl or moving it towards the drawer.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the open drawer, but there is no visible progress in placing the silver bowl inside the drawer across the frames.",
+  "reasoning": "The frames show the robot arm in a static position without any visible movement or interaction with the silver bowl or the drawer. There is no indication of the task being actively pursued or any subtasks being completed, such as grasping the bowl or moving it towards the drawer."
+}
+
+[batch 45/48] t=46.0s  frames=[44.0, 45.0, 46.0, 47.0, 48.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The arm's position remains largely unchanged across the frames.
+  reasoning:   The task requires placing a silver bowl in the bottom drawer and closing it. However, there is no evidence of the bowl being handled or moved towards the drawer. The robot arm's position does not indicate progress towards completing the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The arm's position remains largely unchanged across the frames.",
+  "reasoning": "The task requires placing a silver bowl in the bottom drawer and closing it. However, there is no evidence of the bowl being handled or moved towards the drawer. The robot arm's position does not indicate progress towards completing the task."
+}
+
+[batch 46/48] t=47.0s  frames=[45.0, 46.0, 47.0, 48.0, 49.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer is open, but there is no indication of the bowl being placed inside.
+  reasoning:   The task requires placing a silver bowl in the bottom drawer and closing it. The frames show no progress towards this goal, as the bowl is not visible and the drawer remains open without any action towards closing it. The robot does not appear to be actively completing the task.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer is open, but there is no indication of the bowl being placed inside.",
+  "reasoning": "The task requires placing a silver bowl in the bottom drawer and closing it. The frames show no progress towards this goal, as the bowl is not visible and the drawer remains open without any action towards closing it. The robot does not appear to be actively completing the task."
+}
+
+[batch 47/48] t=48.0s  frames=[46.0, 47.0, 48.0, 49.0, 50.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00050_t50.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.
+  reasoning:   Across the frames, the robot arm remains in a similar position without any visible interaction with the drawer or the silver bowl. There is no indication of the task being actively pursued or any subtasks being completed.
+  raw_response: {
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible progress in opening the drawer or handling the silver bowl.",
+  "reasoning": "Across the frames, the robot arm remains in a similar position without any visible interaction with the drawer or the silver bowl. There is no indication of the task being actively pursued or any subtasks being completed."
+}
+
+[batch 48/48] t=49.0s  frames=[47.0, 48.0, 49.0, 50.0, 51.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00050_t50.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00051_t51.0s.jpg']
+  observation: The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer appears to be open, but there is no indication of the bowl being placed inside.
+  reasoning:   The frames show the robot arm near the cabinet, but there is no evidence of the silver bowl being handled or moved towards the drawer. Without the bowl in sight or any progress towards placing it in the drawer, the task is unlikely to be completed successfully.
+  raw_response: ```json
+{
+  "confidence": 0,
+  "observation": "The robot arm is positioned near the cabinet, but there is no visible silver bowl in its grasp or nearby. The drawer appears to be open, but there is no indication of the bowl being placed inside.",
+  "reasoning": "The frames show the robot arm near the cabinet, but there is no evidence of the silver bowl being handled or moved towards the drawer. Without the bowl in sight or any progress towards placing it in the drawer, the task is unlikely to be completed successfully."
+}
+```
+

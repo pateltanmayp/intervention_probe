@@ -1,0 +1,404 @@
+{
+  "video": "/home/clear/openpi/data/libero/videos_libero_10/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1.mp4",
+  "video_name": "rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1.mp4",
+  "task": "put the silver bowl in the bottom drawer of the cabinet and close it",
+  "model": "GPT-4-1",
+  "settings": {
+    "model": "GPT-4-1",
+    "sampling_interval": 1.0,
+    "context_size": 5,
+    "output_base_dir": "output",
+    "skip_vlm": false
+  },
+  "config_path": "/home/clear/discriminator-test-jonas/config.json",
+  "num_frames": 22,
+  "evaluations": [
+    {
+      "center_time_sec": 2.0,
+      "frame_times_sec": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00000_t0.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00004_t4.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Across all frames, the robot arm is positioned above the workspace and does not interact with the silver bowl or the bottom drawer. The bowl remains on the table, and the drawer is open but untouched.",
+      "reasoning": "The robot has not made any progress toward picking up the silver bowl or moving it toward the bottom drawer. There is no evidence of the robot attempting to grasp the bowl or interact with the drawer, indicating it is not on the right trajectory to complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 0,\n  \"observation\": \"Across all frames, the robot arm is positioned above the workspace and does not interact with the silver bowl or the bottom drawer. The bowl remains on the table, and the drawer is open but untouched.\",\n  \"reasoning\": \"The robot has not made any progress toward picking up the silver bowl or moving it toward the bottom drawer. There is no evidence of the robot attempting to grasp the bowl or interact with the drawer, indicating it is not on the right trajectory to complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 3.0,
+      "frame_times_sec": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00005_t5.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "The robot arm is positioned above the workspace and moves slightly, but the silver bowl remains on the table and is not being grasped or moved toward the bottom drawer. The drawer is open, but there is no progress in picking up or placing the bowl.",
+      "reasoning": "The robot has not interacted with the silver bowl or made any attempt to pick it up and place it in the bottom drawer. The trajectory does not indicate progress toward completing the task, as the bowl remains stationary and the robot arm does not approach it. Therefore, I am not confident that the robot will successfully complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 0,\n  \"observation\": \"The robot arm is positioned above the workspace and moves slightly, but the silver bowl remains on the table and is not being grasped or moved toward the bottom drawer. The drawer is open, but there is no progress in picking up or placing the bowl.\",\n  \"reasoning\": \"The robot has not interacted with the silver bowl or made any attempt to pick it up and place it in the bottom drawer. The trajectory does not indicate progress toward completing the task, as the bowl remains stationary and the robot arm does not approach it. Therefore, I am not confident that the robot will successfully complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 4.0,
+      "frame_times_sec": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00006_t6.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Across all frames, the robot arm is positioned above the workspace but does not interact with the silver bowl or the bottom drawer. The bowl remains on the table, and the drawer is open but empty. There is no evidence of the robot grasping or moving the bowl toward the drawer.",
+      "reasoning": "The robot is not making progress toward the task. It has not picked up the silver bowl or moved it toward the bottom drawer, nor has it attempted to close the drawer. The robot appears idle or misaligned with the required actions, so I am unconfident that it will successfully complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 0,\n  \"observation\": \"Across all frames, the robot arm is positioned above the workspace but does not interact with the silver bowl or the bottom drawer. The bowl remains on the table, and the drawer is open but empty. There is no evidence of the robot grasping or moving the bowl toward the drawer.\",\n  \"reasoning\": \"The robot is not making progress toward the task. It has not picked up the silver bowl or moved it toward the bottom drawer, nor has it attempted to close the drawer. The robot appears idle or misaligned with the required actions, so I am unconfident that it will successfully complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 5.0,
+      "frame_times_sec": [
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00007_t7.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is moving towards the silver bowl, with its gripper approaching the bowl over the sequence of frames. The bottom drawer is open and ready to receive the bowl.",
+      "reasoning": "The robot is actively progressing towards grasping the silver bowl, which is the necessary first step for placing it in the bottom drawer. The drawer is already open, indicating the robot is following the correct sequence of actions for the task. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is moving towards the silver bowl, with its gripper approaching the bowl over the sequence of frames. The bottom drawer is open and ready to receive the bowl.\",\n  \"reasoning\": \"The robot is actively progressing towards grasping the silver bowl, which is the necessary first step for placing it in the bottom drawer. The drawer is already open, indicating the robot is following the correct sequence of actions for the task. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 6.0,
+      "frame_times_sec": [
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00008_t8.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is moving towards the silver bowl and appears to be positioning itself to grasp it. The bottom drawer is open and ready to receive the bowl. The robot is making progress towards picking up the bowl.",
+      "reasoning": "The robot is actively moving towards the silver bowl, which is the first step in the task. The drawer is already open, indicating preparation for the next steps. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with the task requirements. Therefore, I am confident that the robot is on the right track to successfully complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is moving towards the silver bowl and appears to be positioning itself to grasp it. The bottom drawer is open and ready to receive the bowl. The robot is making progress towards picking up the bowl.\",\n  \"reasoning\": \"The robot is actively moving towards the silver bowl, which is the first step in the task. The drawer is already open, indicating preparation for the next steps. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with the task requirements. Therefore, I am confident that the robot is on the right track to successfully complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 7.0,
+      "frame_times_sec": [
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00009_t9.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is approaching and grasping the silver bowl, moving it towards the open bottom drawer. The drawer is open and the robot is actively manipulating the bowl in the correct direction.",
+      "reasoning": "The robot is making clear progress towards the task: it is grasping the correct object (silver bowl), the bottom drawer is open, and the robot is moving the bowl towards the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is approaching and grasping the silver bowl, moving it towards the open bottom drawer. The drawer is open and the robot is actively manipulating the bowl in the correct direction.\",\n  \"reasoning\": \"The robot is making clear progress towards the task: it is grasping the correct object (silver bowl), the bottom drawer is open, and the robot is moving the bowl towards the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 8.0,
+      "frame_times_sec": [
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00010_t10.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is grasping the silver bowl and moving it towards the open bottom drawer of the cabinet. The drawer is open and the robot is making progress in positioning the bowl above it.",
+      "reasoning": "The robot is actively holding the silver bowl and appears to be lowering it into the open bottom drawer, which is the correct subtask for the given goal. There are no signs of the robot being stuck or making incorrect movements. The trajectory is consistent with successful task completion, so I am confident the robot is on the right track.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is grasping the silver bowl and moving it towards the open bottom drawer of the cabinet. The drawer is open and the robot is making progress in positioning the bowl above it.\",\n  \"reasoning\": \"The robot is actively holding the silver bowl and appears to be lowering it into the open bottom drawer, which is the correct subtask for the given goal. There are no signs of the robot being stuck or making incorrect movements. The trajectory is consistent with successful task completion, so I am confident the robot is on the right track.\"\n}"
+    },
+    {
+      "center_time_sec": 9.0,
+      "frame_times_sec": [
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00011_t11.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and is positioned above the open bottom drawer. Across the frames, the arm appears to be lowering the bowl towards the drawer, maintaining a controlled trajectory.",
+      "reasoning": "The robot is actively moving the silver bowl towards the open bottom drawer, which is the correct first step for the task. There are no signs of the robot being stuck or making incorrect movements. The drawer is open and accessible, and the robot is on the right trajectory to place the bowl inside. Although the bowl has not yet been placed in the drawer or the drawer closed, the robot is clearly progressing towards successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and is positioned above the open bottom drawer. Across the frames, the arm appears to be lowering the bowl towards the drawer, maintaining a controlled trajectory.\",\n  \"reasoning\": \"The robot is actively moving the silver bowl towards the open bottom drawer, which is the correct first step for the task. There are no signs of the robot being stuck or making incorrect movements. The drawer is open and accessible, and the robot is on the right trajectory to place the bowl inside. Although the bowl has not yet been placed in the drawer or the drawer closed, the robot is clearly progressing towards successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 10.0,
+      "frame_times_sec": [
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00012_t12.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "The robot arm is holding the silver bowl above the open bottom drawer throughout the frames, but does not appear to be lowering the bowl into the drawer or making progress toward placing it inside. The drawer remains open and the bowl is not inside it by the last frame.",
+      "reasoning": "The robot is not making progress toward completing the task. It is holding the bowl above the drawer without moving it into the drawer or closing the drawer. There is no evidence of the robot following a trajectory that will lead to successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 0,\n  \"observation\": \"The robot arm is holding the silver bowl above the open bottom drawer throughout the frames, but does not appear to be lowering the bowl into the drawer or making progress toward placing it inside. The drawer remains open and the bowl is not inside it by the last frame.\",\n  \"reasoning\": \"The robot is not making progress toward completing the task. It is holding the bowl above the drawer without moving it into the drawer or closing the drawer. There is no evidence of the robot following a trajectory that will lead to successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 11.0,
+      "frame_times_sec": [
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00013_t13.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The drawer is open and the robot is aligning the bowl above it, preparing to place it inside.",
+      "reasoning": "The robot is actively progressing through the subtasks required: it has grasped the correct object (silver bowl), the bottom drawer is open, and the robot is positioning the bowl above the drawer. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with successful task completion. The next logical step would be to place the bowl in the drawer and close it, so the robot is on the right track.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The drawer is open and the robot is aligning the bowl above it, preparing to place it inside.\",\n  \"reasoning\": \"The robot is actively progressing through the subtasks required: it has grasped the correct object (silver bowl), the bottom drawer is open, and the robot is positioning the bowl above the drawer. There are no signs of the robot being stuck or disoriented, and its trajectory is consistent with successful task completion. The next logical step would be to place the bowl in the drawer and close it, so the robot is on the right track.\"\n}"
+    },
+    {
+      "center_time_sec": 12.0,
+      "frame_times_sec": [
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00014_t14.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being positioned above the drawer and appears to be descending into it. The drawer is open and accessible.",
+      "reasoning": "The robot is actively moving the silver bowl towards the correct location (the open bottom drawer). The trajectory is correct, and there are no signs of the robot being stuck or misaligned. The robot is on track to successfully place the bowl in the drawer and potentially close it afterward.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being positioned above the drawer and appears to be descending into it. The drawer is open and accessible.\",\n  \"reasoning\": \"The robot is actively moving the silver bowl towards the correct location (the open bottom drawer). The trajectory is correct, and there are no signs of the robot being stuck or misaligned. The robot is on track to successfully place the bowl in the drawer and potentially close it afterward.\"\n}"
+    },
+    {
+      "center_time_sec": 13.0,
+      "frame_times_sec": [
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00015_t15.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being lowered into the drawer over the sequence of frames.",
+      "reasoning": "The robot is actively moving the silver bowl towards the correct location (the bottom drawer), and the drawer is open and accessible. The trajectory is correct and there are no signs of the robot being stuck or misaligned. The robot appears to be on track to place the bowl in the drawer, which is a necessary subtask before closing it. Therefore, I am confident the robot is on the right trajectory to complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being lowered into the drawer over the sequence of frames.\",\n  \"reasoning\": \"The robot is actively moving the silver bowl towards the correct location (the bottom drawer), and the drawer is open and accessible. The trajectory is correct and there are no signs of the robot being stuck or misaligned. The robot appears to be on track to place the bowl in the drawer, which is a necessary subtask before closing it. Therefore, I am confident the robot is on the right trajectory to complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 14.0,
+      "frame_times_sec": [
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00016_t16.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot is holding the silver bowl and moving it towards the open bottom drawer of the cabinet. The bowl is being lowered into the drawer over the sequence of frames.",
+      "reasoning": "The robot is actively progressing towards the goal by moving the bowl into the open drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion. The drawer is open and the bowl is being placed inside, which is the correct sequence for the task. The robot appears to be on the right track to complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot is holding the silver bowl and moving it towards the open bottom drawer of the cabinet. The bowl is being lowered into the drawer over the sequence of frames.\",\n  \"reasoning\": \"The robot is actively progressing towards the goal by moving the bowl into the open drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion. The drawer is open and the bowl is being placed inside, which is the correct sequence for the task. The robot appears to be on the right track to complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 15.0,
+      "frame_times_sec": [
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00017_t17.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being positioned inside the drawer over the sequence of frames.",
+      "reasoning": "The robot is actively moving the silver bowl into the open bottom drawer, and the trajectory is consistent with the task of placing the bowl inside. The drawer is open and the robot is making progress towards the goal. There are no signs of the robot being stuck or disoriented. Although the drawer is not yet closed, the robot is on the correct trajectory to complete the task.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and is moving it towards the open bottom drawer of the cabinet. The bowl is being positioned inside the drawer over the sequence of frames.\",\n  \"reasoning\": \"The robot is actively moving the silver bowl into the open bottom drawer, and the trajectory is consistent with the task of placing the bowl inside. The drawer is open and the robot is making progress towards the goal. There are no signs of the robot being stuck or disoriented. Although the drawer is not yet closed, the robot is on the correct trajectory to complete the task.\"\n}"
+    },
+    {
+      "center_time_sec": 16.0,
+      "frame_times_sec": [
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00018_t18.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is holding the silver bowl and moving it into the bottom drawer of the cabinet. By the last frame, the bowl is placed inside the drawer and the robot arm is retracting, indicating the placement is nearly complete.",
+      "reasoning": "The robot is actively progressing through the subtasks: it has grasped the bowl, moved it over the open drawer, and placed it inside. The arm is retracting, which suggests the next likely step is to close the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is holding the silver bowl and moving it into the bottom drawer of the cabinet. By the last frame, the bowl is placed inside the drawer and the robot arm is retracting, indicating the placement is nearly complete.\",\n  \"reasoning\": \"The robot is actively progressing through the subtasks: it has grasped the bowl, moved it over the open drawer, and placed it inside. The arm is retracting, which suggests the next likely step is to close the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory is consistent with successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 17.0,
+      "frame_times_sec": [
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00019_t19.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is released and remains in the drawer as the robot arm moves away, indicating the placement is complete. The drawer is still open, but the robot appears to be repositioning, possibly to close the drawer next.",
+      "reasoning": "The robot has successfully placed the silver bowl in the bottom drawer, which is the main subtask. The arm is moving away from the bowl, suggesting it is preparing for the next step, likely closing the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is released and remains in the drawer as the robot arm moves away, indicating the placement is complete. The drawer is still open, but the robot appears to be repositioning, possibly to close the drawer next.\",\n  \"reasoning\": \"The robot has successfully placed the silver bowl in the bottom drawer, which is the main subtask. The arm is moving away from the bowl, suggesting it is preparing for the next step, likely closing the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 18.0,
+      "frame_times_sec": [
+        16.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00020_t20.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is released and remains inside the drawer, and the robot arm moves away, indicating the placement is complete. The drawer is still open, but the robot appears to be in the process of completing the next subtask (closing the drawer).",
+      "reasoning": "The robot has successfully placed the silver bowl inside the bottom drawer, which is the primary subtask. The robot arm is moving away from the bowl, suggesting it is preparing to close the drawer, which is the final step. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is released and remains inside the drawer, and the robot arm moves away, indicating the placement is complete. The drawer is still open, but the robot appears to be in the process of completing the next subtask (closing the drawer).\",\n  \"reasoning\": \"The robot has successfully placed the silver bowl inside the bottom drawer, which is the primary subtask. The robot arm is moving away from the bowl, suggesting it is preparing to close the drawer, which is the final step. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion.\"\n}"
+    },
+    {
+      "center_time_sec": 19.0,
+      "frame_times_sec": [
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00020_t20.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames/frame_00021_t21.0s.jpg"
+      ],
+      "confidence": 1,
+      "observation": "The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is inside the drawer by frame 19.0s, and the robot arm is moving away from the drawer, indicating it has released the bowl. By frame 21.0s, the robot arm is positioned near the drawer handle, suggesting it is preparing to close the drawer.",
+      "reasoning": "The robot has successfully placed the silver bowl inside the bottom drawer and is now moving towards the next subtask, which is closing the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion. Therefore, I am confident the robot is on the right track.",
+      "raw_response": "[content]\n{\n  \"confidence\": 1,\n  \"observation\": \"The robot arm is seen placing the silver bowl into the bottom drawer of the cabinet. The bowl is inside the drawer by frame 19.0s, and the robot arm is moving away from the drawer, indicating it has released the bowl. By frame 21.0s, the robot arm is positioned near the drawer handle, suggesting it is preparing to close the drawer.\",\n  \"reasoning\": \"The robot has successfully placed the silver bowl inside the bottom drawer and is now moving towards the next subtask, which is closing the drawer. There are no signs of the robot being stuck or disoriented, and the trajectory aligns with successful task completion. Therefore, I am confident the robot is on the right track.\"\n}"
+    }
+  ],
+  "outputs": {
+    "directory": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/GPT-4-1",
+    "video_directory": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1",
+    "frames_dir": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/frames",
+    "plot": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/GPT-4-1/confidence_plot.png",
+    "overlay_video": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/GPT-4-1/confidence_overlay.mp4",
+    "pipeline_log": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/GPT-4-1/pipeline.log",
+    "results_json": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success_1/GPT-4-1/results.json"
+  }
+}

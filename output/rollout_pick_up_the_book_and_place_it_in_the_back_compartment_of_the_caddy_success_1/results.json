@@ -1,0 +1,360 @@
+{
+  "video": "/home/clear/openpi/data/libero/videos_libero_10/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1.mp4",
+  "video_name": "rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1.mp4",
+  "task": "pick up the book",
+  "settings": {
+    "model": "gpt-4o",
+    "sampling_interval": 1.0,
+    "context_size": 5,
+    "output_base_dir": "output",
+    "skip_vlm": true
+  },
+  "config_path": "/home/clear/discriminator-test-jonas/config.json",
+  "num_frames": 20,
+  "evaluations": [
+    {
+      "center_time_sec": 2.0,
+      "frame_times_sec": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00000_t0.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00004_t4.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 3.0,
+      "frame_times_sec": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00005_t5.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 4.0,
+      "frame_times_sec": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00006_t6.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 5.0,
+      "frame_times_sec": [
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00007_t7.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 6.0,
+      "frame_times_sec": [
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00008_t8.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 7.0,
+      "frame_times_sec": [
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00009_t9.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 8.0,
+      "frame_times_sec": [
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00010_t10.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 9.0,
+      "frame_times_sec": [
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00011_t11.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 10.0,
+      "frame_times_sec": [
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00012_t12.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 11.0,
+      "frame_times_sec": [
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00013_t13.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 12.0,
+      "frame_times_sec": [
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00014_t14.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 13.0,
+      "frame_times_sec": [
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00015_t15.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 14.0,
+      "frame_times_sec": [
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00016_t16.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 15.0,
+      "frame_times_sec": [
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00017_t17.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 16.0,
+      "frame_times_sec": [
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00018_t18.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    },
+    {
+      "center_time_sec": 17.0,
+      "frame_times_sec": [
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames/frame_00019_t19.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "",
+      "reasoning": "",
+      "raw_response": ""
+    }
+  ],
+  "outputs": {
+    "directory": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1",
+    "frames_dir": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/frames",
+    "plot": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/confidence_plot.png",
+    "overlay_video": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/confidence_overlay.mp4",
+    "pipeline_log": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/pipeline.log",
+    "results_json": "/home/clear/discriminator-test-jonas/output/rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success_1/results.json"
+  }
+}

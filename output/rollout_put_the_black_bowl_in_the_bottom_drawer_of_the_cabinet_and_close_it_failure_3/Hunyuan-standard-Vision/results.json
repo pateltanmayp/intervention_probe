@@ -1,0 +1,1034 @@
+{
+  "video": "/home/clear/openpi/data/libero/videos_libero_10/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3.mp4",
+  "video_name": "rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3.mp4",
+  "task": "put the silver bowl in the bottom drawer of the cabinet and close it",
+  "model": "Hunyuan-standard-Vision",
+  "settings": {
+    "model": "Hunyuan-standard-Vision",
+    "sampling_interval": 1.0,
+    "context_size": 5,
+    "output_base_dir": "output",
+    "skip_vlm": false
+  },
+  "config_path": "/home/clear/discriminator-test-jonas/config.json",
+  "num_frames": 52,
+  "evaluations": [
+    {
+      "center_time_sec": 2.0,
+      "frame_times_sec": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00000_t0.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "No change in the position of the robot or the bowl.",
+      "reasoning": "At t=2.0s, the scene is still static, with no indication of movement.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"No change in the position of the robot or the bowl.\",\n      \"reasoning\": \"At t=0.0s, the scene is static and nothing appears to be moving.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"No change in the position of the robot or the bowl.\",\n      \"reasoning\": \"At t=1.0s, the scene remains unchanged, indicating no action has taken place.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"No change in the position of the robot or the bowl.\",\n      \"reasoning\": \"At t=2.0s, the scene is still static, with no indication of movement.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"No change in the position of the robot or the bowl.\",\n      \"reasoning\": \"At t=3.0s, the scene continues to be static, with no action observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"No change in the position of the robot or the bowl.\",\n      \"reasoning\": \"At t=4.0s, the scene remains unchanged, indicating no action has taken place to move the bowl to the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 3.0,
+      "frame_times_sec": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still stationary, position of objects unchanged",
+      "reasoning": "No action has been taken",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is stationary, bowl is on the countertop\",\n      \"reasoning\": \"No action has been taken yet\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 4.0,
+      "frame_times_sec": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still stationary, position of objects unchanged",
+      "reasoning": "No action has been taken yet",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is stationary, bowl is on the table\",\n      \"reasoning\": \"No action has been taken yet\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken yet\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position of objects unchanged\",\n      \"reasoning\": \"No action has been taken yet\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary or moving very slightly, bowl is still on the table\",\n      \"reasoning\": \"No significant action has been taken\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to have moved slightly, bowl is still on the table or possibly starting to move\",\n      \"reasoning\": \"Robot may be beginning to move towards the bowl, but not yet in the correct position\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 5.0,
+      "frame_times_sec": [
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still stationary, position unchanged",
+      "reasoning": "No action observed yet.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 3.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is stationary, bowl is on the table\",\n      \"reasoning\": \"No action observed yet.\"\n    },\n    {\n      \"t\": 4.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position unchanged\",\n      \"reasoning\": \"No action observed yet.\"\n    },\n    {\n      \"t\": 5.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position unchanged\",\n      \"reasoning\": \"No action observed yet.\"\n    },\n    {\n      \"t\": 6.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary or slightly moved, position unchanged\",\n      \"reasoning\": \"No significant action observed.\"\n    },\n    {\n      \"t\": 7.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot is positioned near the bowl, likely in the process of picking it up\",\n      \"reasoning\": \"Robot appears to be moving towards the bowl, indicating it may soon pick it up.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 6.0,
+      "frame_times_sec": [
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still stationary, position unchanged",
+      "reasoning": "No action has been taken yet.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 4.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is stationary, bowl is on the table\",\n      \"reasoning\": \"No action has been taken yet.\"\n    },\n    {\n      \"t\": 5.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position unchanged\",\n      \"reasoning\": \"No action has been taken yet.\"\n    },\n    {\n      \"t\": 6.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, position unchanged\",\n      \"reasoning\": \"No action has been taken yet.\"\n    },\n    {\n      \"t\": 7.0,\n      \"confidence\": 0.5,\n      \"observation\": \"Robot is\u9760\u8fd1\u7897\uff0c\u53ef\u80fd\u5f00\u59cb\u79fb\u52a8\",\n      \"reasoning\": \"Robot appears to be approaching the bowl, indicating potential movement.\"\n    },\n    {\n      \"t\": 8.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot is positioned over the bowl or near it, likely in the process of picking it up\",\n      \"reasoning\": \"Robot appears to be in the process of picking up the bowl or is already holding it.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 7.0,
+      "frame_times_sec": [
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the table, but there might be initial movement towards the bowl or drawer.",
+      "reasoning": "No definitive action towards the drawer or bowl is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 5.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the table with various objects on it, but not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 6.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the table with no significant change in position or action.\",\n      \"reasoning\": \"No action related to the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 7.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the table, but there might be initial movement towards the bowl or drawer.\",\n      \"reasoning\": \"No definitive action towards the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 8.0,\n      \"confidence\": 0.5,\n      \"observation\": \"Robot appears to be closer to the drawer and might be attempting to interact with it or the bowl.\",\n      \"reasoning\": \"Robot's position suggests initial movement towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 9.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot is\u9760\u8fd1 the drawer and likely interacting with it or the bowl, indicating a possible attempt to put the bowl in the drawer.\",\n      \"reasoning\": \"Robot's position and potential interaction with the drawer or bowl suggest that the task is in progress.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 8.0,
+      "frame_times_sec": [
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm remains in similar position, no significant movement towards the drawer.",
+      "reasoning": "No action towards the drawer is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is positioned near the bottle, not near the drawer.\",\n      \"reasoning\": \"No action towards the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is still positioned near the bottle, no change in position.\",\n      \"reasoning\": \"No action towards the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in similar position, no significant movement towards the drawer.\",\n      \"reasoning\": \"No action towards the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm appears to be in a similar position, possibly starting to move or having moved slightly, but still not towards the drawer.\",\n      \"reasoning\": \"No clear action towards the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm or object nearby may have moved, but no definitive action towards the drawer is observed.\",\n      \"reasoning\": \"No clear action towards the drawer is observed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 9.0,
+      "frame_times_sec": [
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm is still in a similar position, with no indication that a bowl has been placed or moved.",
+      "reasoning": "No visible action has occurred to place or move a bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 7.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is positioned near the work surface, but no bowl is visible and no action appears to have been taken yet.\",\n      \"reasoning\": \"No bowl is present, and the robot arm does not seem to be in a position to place a bowl.\"\n    },\n    {\n      \"t\": 8.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in a similar position as in frame 7.0, with no significant change in the scene.\",\n      \"reasoning\": \"No visible action has occurred to place or move a bowl.\"\n    },\n    {\n      \"t\": 9.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is still in a similar position, with no indication that a bowl has been placed or moved.\",\n      \"reasoning\": \"No visible action has occurred to place or move a bowl.\"\n    },\n    {\n      \"t\": 10.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot arm appears to have moved slightly, but no bowl is visible in the bottom drawer or anywhere else in the scene.\",\n      \"reasoning\": \"While the robot arm may have moved, no bowl has been placed in the drawer.\"\n    },\n    {\n      \"t\": 11.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is still in the area, but no bowl is visible in the bottom drawer, and no apparent action has been taken to close the drawer.\",\n      \"reasoning\": \"No bowl is present in the drawer, and no visible action has occurred to place or close the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 10.0,
+      "frame_times_sec": [
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot appears to have moved slightly and may be approaching the drawer or bowl area.",
+      "reasoning": "Robot's position has changed slightly, suggesting potential movement towards the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 8.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden pieces, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to the drawer or bowl.\"\n    },\n    {\n      \"t\": 9.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as frame 8, still not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to the drawer or bowl.\"\n    },\n    {\n      \"t\": 10.0,\n      \"confidence\": 0.2,\n      \"observation\": \"Robot appears to have moved slightly and may be approaching the drawer or bowl area.\",\n      \"reasoning\": \"Robot's position has changed slightly, suggesting potential movement towards the drawer.\"\n    },\n    {\n      \"t\": 11.0,\n      \"confidence\": 0.6,\n      \"observation\": \"Robot is closer to the drawer and may have started interacting with it.\",\n      \"reasoning\": \"Robot's position and orientation suggest it is engaging with the drawer or nearby objects.\"\n    },\n    {\n      \"t\": 12.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot appears to be near or inside the drawer, likely in the process of closing it.\",\n      \"reasoning\": \"Robot's position and possible interaction with the drawer suggest it is completing the task of putting the bowl in the drawer and closing it.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 11.0,
+      "frame_times_sec": [
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still in the same position with no visible bowl or drawer interaction.",
+      "reasoning": "No visible action related to the task.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 9.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned above the table with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"No visible action related to the task.\"\n    },\n    {\n      \"t\": 10.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"No visible action related to the task.\"\n    },\n    {\n      \"t\": 11.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still in the same position with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"No visible action related to the task.\"\n    },\n    {\n      \"t\": 12.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still in the same position with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"No visible action related to the task.\"\n    },\n    {\n      \"t\": 13.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still in the same position with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"No visible action related to the task.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 12.0,
+      "frame_times_sec": [
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden pieces, not near the drawer or bowl.",
+      "reasoning": "No action towards the drawer or bowl is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 10.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden pieces, not near the drawer or bowl.\",\n      \"reasoning\": \"No action towards the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 11.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden pieces, not near the drawer or bowl.\",\n      \"reasoning\": \"No action towards the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 12.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden pieces, not near the drawer or bowl.\",\n      \"reasoning\": \"No action towards the drawer or bowl is observed.\"\n    },\n    {\n      \"t\": 13.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned closer to the drawer but not clearly interacting with it.\",\n      \"reasoning\": \"While the robot is closer to the drawer, there is no definitive action of placing or closing the drawer.\"\n    },\n    {\n      \"t\": 14.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the drawer, but no clear indication of drawer being closed.\",\n      \"reasoning\": \"Although the robot is near the drawer, there is no evidence of the drawer being closed in this frame.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 13.0,
+      "frame_times_sec": [
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the wooden pieces, and a bottle appears on the counter.",
+      "reasoning": "No visible action towards the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 11.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden pieces, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 12.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot's position has not changed significantly, still near the wooden pieces.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 13.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden pieces, and a bottle appears on the counter.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 14.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is closer to the drawer, but not clearly interacting with it.\",\n      \"reasoning\": \"No visible action towards putting the bowl in the drawer.\"\n    },\n    {\n      \"t\": 15.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be interacting with the drawer or near it, but no bowl is visible.\",\n      \"reasoning\": \"Still no clear indication that the bowl has been placed in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 14.0,
+      "frame_times_sec": [
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot appears to be moving towards the cabinet but has not yet interacted with the drawer or bowl.",
+      "reasoning": "Robot's position has changed, but no interaction with the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 12.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not interacting with it.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 13.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the cabinet but not interacting with it or the bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 14.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be moving towards the cabinet but has not yet interacted with the drawer or bowl.\",\n      \"reasoning\": \"Robot's position has changed, but no interaction with the drawer or bowl.\"\n    },\n    {\n      \"t\": 15.0,\n      \"confidence\": 0.5,\n      \"observation\": \"Robot seems to be interacting with the drawer or about to interact with it.\",\n      \"reasoning\": \"Robot's position and orientation suggest it may be beginning to open or interact with the drawer.\"\n    },\n    {\n      \"t\": 16.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot appears to be interacting with the bottom drawer of the cabinet, possibly closing it.\",\n      \"reasoning\": \"Robot's position and orientation, along with the suggested motion, indicate it is likely interacting with the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 15.0,
+      "frame_times_sec": [
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00013_t13.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot appears to be slightly repositioned, but still not interacting with the drawer or bowl.",
+      "reasoning": "No visible action towards the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 13.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not interacting with it.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 14.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position without any noticeable movement or interaction with the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 15.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be slightly repositioned, but still not interacting with the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 16.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the cabinet but has not yet performed the intended action of putting the bowl in the drawer.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 17.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started the action, but the image does not provide clear evidence of the bowl being in the drawer or the drawer being closed.\",\n      \"reasoning\": \"No clear indication of the bowl being placed in the drawer or the drawer being closed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 16.0,
+      "frame_times_sec": [
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00014_t14.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot seems to be slightly repositioned, but still not clearly engaging with the drawer.",
+      "reasoning": "While there might be some movement, it's not enough to indicate the robot is about to put the bowl in the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 14.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not actively engaging with any drawer or object.\",\n      \"reasoning\": \"No visible action indicating the robot is about to put the bowl in the drawer.\"\n    },\n    {\n      \"t\": 15.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot's position appears similar to frame 14.0, with no significant movement or action.\",\n      \"reasoning\": \"Still no indication that the robot is performing the task.\"\n    },\n    {\n      \"t\": 16.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot seems to be slightly repositioned, but still not clearly engaging with the drawer.\",\n      \"reasoning\": \"While there might be some movement, it's not enough to indicate the robot is about to put the bowl in the drawer.\"\n    },\n    {\n      \"t\": 17.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be closer to the drawer, possibly starting to engage with it.\",\n      \"reasoning\": \"There is a hint of movement towards the drawer, but still not definitive action.\"\n    },\n    {\n      \"t\": 18.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot appears to be interacting with the drawer, possibly in the process of putting the bowl inside or closing it.\",\n      \"reasoning\": \"The robot's position and orientation suggest it is actively engaged with the drawer, indicating the task is in progress or completed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 17.0,
+      "frame_times_sec": [
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00015_t15.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot still has not moved towards the drawer.",
+      "reasoning": "No visible movement or action towards the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but has not started the task.\",\n      \"reasoning\": \"No visible movement or action towards the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame.\",\n      \"reasoning\": \"No visible movement or action towards the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still has not moved towards the drawer.\",\n      \"reasoning\": \"No visible movement or action towards the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be in a similar position, possibly starting to move.\",\n      \"reasoning\": \"Slight potential movement, but not definitive action towards the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started the task or is in the process of moving towards the drawer.\",\n      \"reasoning\": \"Still no definitive action, but potential movement suggests beginning of task.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 18.0,
+      "frame_times_sec": [
+        16.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00016_t16.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still in the same position as in previous frames.",
+      "reasoning": "No visible movement or interaction with the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 16.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not interacting with it.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 17.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as in frame 16.0s.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"t\": 18.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still in the same position as in previous frames.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"t\": 19.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be starting to interact with the cabinet or nearby objects, but not clearly putting the bowl in the drawer.\",\n      \"reasoning\": \"Robot's position and orientation suggest potential movement, but not yet definitive action towards the drawer.\"\n    },\n    {\n      \"t\": 20.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started the process of putting the bowl in the drawer, but the action is not complete.\",\n      \"reasoning\": \"While there may be some movement, the image does not clearly show the bowl in the drawer or the drawer closed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 19.0,
+      "frame_times_sec": [
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00017_t17.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still stationary, no action observed.",
+      "reasoning": "Still no movement or interaction with the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is stationary, no action observed.\",\n      \"reasoning\": \"No movement or interaction with the drawer or bowl is evident.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, no action observed.\",\n      \"reasoning\": \"Same as Frame 1, no movement or interaction.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary, no action observed.\",\n      \"reasoning\": \"Still no movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still stationary or slightly moved, no clear action observed.\",\n      \"reasoning\": \"Robot may have slightly moved, but no definitive action towards the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 1,\n      \"observation\": \"Robot appears to be interacting with the bottom drawer, possibly opening or closing it.\",\n      \"reasoning\": \"Robot's position and orientation suggest it is engaging with the drawer, likely in the process of opening or closing it.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 20.0,
+      "frame_times_sec": [
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00018_t18.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the bottle, no visible movement towards the drawer or bowl.",
+      "reasoning": "Robot has not started the task or made progress.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 18.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the bottle, not near the drawer or bowl.\",\n      \"reasoning\": \"Robot has not started the task yet.\"\n    },\n    {\n      \"t\": 19.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the bottle, no significant movement towards the drawer or bowl.\",\n      \"reasoning\": \"Robot has not moved towards the task objective.\"\n    },\n    {\n      \"t\": 20.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the bottle, no visible movement towards the drawer or bowl.\",\n      \"reasoning\": \"Robot has not started the task or made progress.\"\n    },\n    {\n      \"t\": 21.0,\n      \"confidence\": 0.5,\n      \"observation\": \"Robot appears to be moving towards the drawer or beginning to interact with it.\",\n      \"reasoning\": \"Robot may have started the task or is in the initial stages of interacting with the drawer.\"\n    },\n    {\n      \"t\": 22.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot is positioned near or inside the drawer, likely having placed the bowl inside or in the process of closing it.\",\n      \"reasoning\": \"Robot has completed or is in the process of completing the task of putting the bowl in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 21.0,
+      "frame_times_sec": [
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00019_t19.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the bottle, no visible interaction with the drawer or bowl.",
+      "reasoning": "Robot has not started the task or made any progress.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 19.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the bottle, not near the drawer or bowl.\",\n      \"reasoning\": \"Robot has not started the task yet.\"\n    },\n    {\n      \"t\": 20.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the bottle, no significant movement towards the drawer or bowl.\",\n      \"reasoning\": \"Robot has not moved towards the drawer or bowl.\"\n    },\n    {\n      \"t\": 21.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the bottle, no visible interaction with the drawer or bowl.\",\n      \"reasoning\": \"Robot has not started the task or made any progress.\"\n    },\n    {\n      \"t\": 22.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be moving towards the drawer or bowl, but not yet in a position to place the bowl inside.\",\n      \"reasoning\": \"Robot may be beginning to move towards the drawer, but has not completed the task.\"\n    },\n    {\n      \"t\": 23.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the drawer and may have started the process of placing the bowl inside, but the drawer is not closed.\",\n      \"reasoning\": \"Robot has started the task but has not completed it yet.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 22.0,
+      "frame_times_sec": [
+        20.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00020_t20.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot appears to be moving towards the drawer or bowl, but not yet in a position to interact with it.",
+      "reasoning": "Robot has started moving towards the task objective, but not there yet.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 20.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the bottle, not near the drawer or bowl.\",\n      \"reasoning\": \"Robot has not started the task yet.\"\n    },\n    {\n      \"t\": 21.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the bottle, no significant movement towards the drawer or bowl.\",\n      \"reasoning\": \"Robot has not moved towards the task objective.\"\n    },\n    {\n      \"t\": 22.0,\n      \"confidence\": 0.2,\n      \"observation\": \"Robot appears to be moving towards the drawer or bowl, but not yet in a position to interact with it.\",\n      \"reasoning\": \"Robot has started moving towards the task objective, but not there yet.\"\n    },\n    {\n      \"t\": 23.0,\n      \"confidence\": 0.6,\n      \"observation\": \"Robot is closer to the drawer and may be in the process of interacting with it.\",\n      \"reasoning\": \"Robot has moved further towards the task objective and may be attempting to open or close the drawer.\"\n    },\n    {\n      \"t\": 24.0,\n      \"confidence\": 1,\n      \"observation\": \"Robot is positioned near or inside the drawer, likely in the process of closing it.\",\n      \"reasoning\": \"Robot has completed the task or is in the final stages of completing it.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 23.0,
+      "frame_times_sec": [
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00021_t21.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot's arm is closer to the cabinet, potentially indicating it is about to interact with the bowl.",
+      "reasoning": "Robot's arm is in a position that suggests it is ready to pick up the bowl or place it in the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 21.0,\n      \"confidence\": 0.8,\n      \"observation\": \"Robot is positioned near the cabinet and appears to be ready to interact with it.\",\n      \"reasoning\": \"Robot is in close proximity to the cabinet, indicating it might be in the process of performing the task.\"\n    },\n    {\n      \"t\": 22.0,\n      \"confidence\": 0.85,\n      \"observation\": \"Robot's arm seems to have moved slightly, possibly preparing to pick up or place something.\",\n      \"reasoning\": \" slight movement of the robot's arm suggests it is making progress in the task.\"\n    },\n    {\n      \"t\": 23.0,\n      \"confidence\": 0.9,\n      \"observation\": \"Robot's arm is closer to the cabinet, potentially indicating it is about to interact with the bowl.\",\n      \"reasoning\": \"Robot's arm is in a position that suggests it is ready to pick up the bowl or place it in the drawer.\"\n    },\n    {\n      \"t\": 24.0,\n      \"confidence\": 0.95,\n      \"observation\": \"Robot's arm appears to be in the process of moving or has just moved the bowl towards the drawer.\",\n      \"reasoning\": \"Robot's arm position and orientation suggest it is in the final stages of placing the bowl in the drawer.\"\n    },\n    {\n      \"t\": 25.0,\n      \"confidence\": 1.0,\n      \"observation\": \"Robot's arm is or has just been in contact with the drawer, indicating the task may be complete.\",\n      \"reasoning\": \"If the robot's arm is no longer visible or is in a position consistent with completed action, it is likely that the task is finished.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 24.0,
+      "frame_times_sec": [
+        22.0,
+        23.0,
+        24.0,
+        25.0,
+        26.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00022_t22.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm is closer to the cabinet and may be in the process of picking up or placing the bowl.",
+      "reasoning": "Robot arm appears to be in a position that suggests it is engaging with the cabinet or the bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 22.0,\n      \"confidence\": 0.5,\n      \"observation\": \"Robot arm is positioned near the cabinet but not clearly interacting with any objects.\",\n      \"reasoning\": \"Robot arm is not in a clear position to perform the task yet.\"\n    },\n    {\n      \"t\": 23.0,\n      \"confidence\": 0.7,\n      \"observation\": \"Robot arm appears to be moving towards the cabinet or has just started interacting with it.\",\n      \"reasoning\": \"Robot arm seems to be in motion, possibly approaching the bowl or the drawer.\"\n    },\n    {\n      \"t\": 24.0,\n      \"confidence\": 0.8,\n      \"observation\": \"Robot arm is closer to the cabinet and may be in the process of picking up or placing the bowl.\",\n      \"reasoning\": \"Robot arm appears to be in a position that suggests it is engaging with the cabinet or the bowl.\"\n    },\n    {\n      \"t\": 25.0,\n      \"confidence\": 0.9,\n      \"observation\": \"Robot arm seems to be adjusting its position or possibly holding the bowl near the drawer.\",\n      \"reasoning\": \"Robot arm appears to be in a position that suggests it is ready to place the bowl in the drawer.\"\n    },\n    {\n      \"t\": 26.0,\n      \"confidence\": 1.0,\n      \"observation\": \"Robot arm appears to be in the final position or has completed the task of placing the bowl in the drawer.\",\n      \"reasoning\": \"Robot arm is in a position that suggests it has completed the task or is in the final stages of doing so.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 25.0,
+      "frame_times_sec": [
+        23.0,
+        24.0,
+        25.0,
+        26.0,
+        27.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00023_t23.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm is still near the cabinet, potentially in the process of picking up the bowl or about to release it.",
+      "reasoning": "Robot arm's position has not changed significantly, indicating it may be in the final stages of preparing to pick up the bowl or is momentarily paused.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 23.0,\n      \"confidence\": 0.8,\n      \"observation\": \"Robot arm is positioned near the cabinet and bowl, possibly preparing to pick up the bowl.\",\n      \"reasoning\": \"Robot arm is in close proximity to the bowl, indicating it may be in the initial stages of picking up the bowl.\"\n    },\n    {\n      \"t\": 24.0,\n      \"confidence\": 0.85,\n      \"observation\": \"Robot arm appears to be slightly repositioned, possibly beginning to move towards the drawer.\",\n      \"reasoning\": \"Robot arm seems to have moved slightly, suggesting it is in the process of adjusting its position to pick up or place the bowl.\"\n    },\n    {\n      \"t\": 25.0,\n      \"confidence\": 0.9,\n      \"observation\": \"Robot arm is still near the cabinet, potentially in the process of picking up the bowl or about to release it.\",\n      \"reasoning\": \"Robot arm's position has not changed significantly, indicating it may be in the final stages of preparing to pick up the bowl or is momentarily paused.\"\n    },\n    {\n      \"t\": 26.0,\n      \"confidence\": 0.95,\n      \"observation\": \"Robot arm appears to be in a position ready to place the bowl in the drawer or has just released it.\",\n      \"reasoning\": \"Robot arm's position and orientation suggest it is in the process of placing the bowl in the drawer or has just completed the action.\"\n    },\n    {\n      \"t\": 27.0,\n      \"confidence\": 1.0,\n      \"observation\": \"Robot arm has completed the action or is in a post-action state, indicating the bowl may have been placed in the drawer.\",\n      \"reasoning\": \"Robot arm's position and lack of movement suggest that the task of placing the bowl in the drawer has been completed or is complete.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 26.0,
+      "frame_times_sec": [
+        24.0,
+        25.0,
+        26.0,
+        27.0,
+        28.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00024_t24.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden block, not near the drawer or bowl.",
+      "reasoning": "No visible action towards the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action towards the drawer or bowl.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 27.0,
+      "frame_times_sec": [
+        25.0,
+        26.0,
+        27.0,
+        28.0,
+        29.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00025_t25.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot position has not changed significantly, still near the wooden block.",
+      "reasoning": "No action related to putting the bowl in the drawer is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 25.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near any drawer.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"t\": 26.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, without any movement towards a drawer.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"t\": 27.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position has not changed significantly, still near the wooden block.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"t\": 28.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position remains the same as in previous frames, still near the wooden block.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"t\": 29.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position continues to be the same, without any indication of movement towards a drawer.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 28.0,
+      "frame_times_sec": [
+        26.0,
+        27.0,
+        28.0,
+        29.0,
+        30.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00026_t26.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot may have started to move towards or interact with the wooden block.",
+      "reasoning": "Slight changes in robot's position or orientation could indicate the beginning of an action related to the wooden block.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 26.0,\n      \"confidence\": 0.8,\n      \"observation\": \"Robot is positioned near the wooden block, possibly preparing to interact with it.\",\n      \"reasoning\": \"Robot's position and orientation suggest it is in the initial stages of a task, likely related to the wooden block.\"\n    },\n    {\n      \"t\": 27.0,\n      \"confidence\": 0.85,\n      \"observation\": \"Robot's position remains similar, possibly continuing to observe or prepare to move towards the wooden block.\",\n      \"reasoning\": \"No significant change in robot's position or orientation, indicating a continued preparation phase.\"\n    },\n    {\n      \"t\": 28.0,\n      \"confidence\": 0.9,\n      \"observation\": \"Robot may have started to move towards or interact with the wooden block.\",\n      \"reasoning\": \"Slight changes in robot's position or orientation could indicate the beginning of an action related to the wooden block.\"\n    },\n    {\n      \"t\": 29.0,\n      \"confidence\": 0.95,\n      \"observation\": \"Robot is likely in the process of interacting with the wooden block or has just completed an action.\",\n      \"reasoning\": \"Further movement or orientation change suggests active engagement with the wooden block.\"\n    },\n    {\n      \"t\": 30.0,\n      \"confidence\": 0.98,\n      \"observation\": \"Robot may have completed an action related to the wooden block and is possibly preparing for the next step.\",\n      \"reasoning\": \"No significant change in robot's position or orientation, indicating the completion of a task related to the wooden block and potential preparation for the next step.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 29.0,
+      "frame_times_sec": [
+        27.0,
+        28.0,
+        29.0,
+        30.0,
+        31.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00027_t27.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden block, with no change in position or action.",
+      "reasoning": "No indication of the robot performing any action related to the bowl or drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near any drawer or bowl.\",\n      \"reasoning\": \"No indication of the robot performing any action related to the bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, with no change in position or action.\",\n      \"reasoning\": \"No indication of the robot performing any action related to the bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, with no change in position or action.\",\n      \"reasoning\": \"No indication of the robot performing any action related to the bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, with no change in position or action.\",\n      \"reasoning\": \"No indication of the robot performing any action related to the bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, with no change in position or action.\",\n      \"reasoning\": \"No indication of the robot performing any action related to the bowl or drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 30.0,
+      "frame_times_sec": [
+        28.0,
+        29.0,
+        30.0,
+        31.0,
+        32.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00028_t28.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Still same as previous frames, robot's arm is near the wooden block.",
+      "reasoning": "No indication of the robot beginning or continuing the task.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot's arm is positioned near the wooden block, not near any drawer or bowl.\",\n      \"reasoning\": \"No indication of the robot performing the task of putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Same as frame 1, robot's arm is still positioned near the wooden block.\",\n      \"reasoning\": \"No change in the robot's position or action.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Still same as previous frames, robot's arm is near the wooden block.\",\n      \"reasoning\": \"No indication of the robot beginning or continuing the task.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Still same as previous frames, robot's arm is near the wooden block.\",\n      \"reasoning\": \"No indication of the robot beginning or continuing the task.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Still same as previous frames, robot's arm is near the wooden block.\",\n      \"reasoning\": \"No indication of the robot beginning or continuing the task.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 31.0,
+      "frame_times_sec": [
+        29.0,
+        30.0,
+        31.0,
+        32.0,
+        33.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00029_t29.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot remains in the same position as previous frames, still near the wooden block.",
+      "reasoning": "No visible action related to putting a bowl in a drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near any drawers.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, without any change in position or action.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as previous frames, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot continues to be in the same position without any visible action towards a drawer.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as previous frames, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 32.0,
+      "frame_times_sec": [
+        30.0,
+        31.0,
+        32.0,
+        33.0,
+        34.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00030_t30.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm remains in the same position near the wooden block, with no change in action.",
+      "reasoning": "No visible action related to putting a bowl in a drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is positioned near the wooden block, not near any drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is still positioned near the wooden block, with no change in position or action.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in the same position near the wooden block, with no change in action.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm continues to be in the same position near the wooden block, with no change in action.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in the same position near the wooden block, with no change in action.\",\n      \"reasoning\": \"No visible action related to putting a bowl in a drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 33.0,
+      "frame_times_sec": [
+        31.0,
+        32.0,
+        33.0,
+        34.0,
+        35.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00031_t31.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot arm remains in the same position near the wooden block, with no indication of interaction with a bowl or drawer.",
+      "reasoning": "No visible bowl or drawer interaction in frame 3.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is positioned near the wooden block, not near any bowl or drawer.\",\n      \"reasoning\": \"No visible bowl or drawer interaction in frame 1.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm is still positioned near the wooden block, without any change in position or interaction with a bowl or drawer.\",\n      \"reasoning\": \"No visible bowl or drawer interaction in frame 2.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in the same position near the wooden block, with no indication of interaction with a bowl or drawer.\",\n      \"reasoning\": \"No visible bowl or drawer interaction in frame 3.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm continues to be in the same position near the wooden block, with no indication of interaction with a bowl or drawer.\",\n      \"reasoning\": \"No visible bowl or drawer interaction in frame 4.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot arm remains in the same position near the wooden block, with no indication of interaction with a bowl or drawer.\",\n      \"reasoning\": \"No visible bowl or drawer interaction in frame 5.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 34.0,
+      "frame_times_sec": [
+        32.0,
+        33.0,
+        34.0,
+        35.0,
+        36.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00032_t32.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot remains near the wooden block, with no indication of interaction with a bowl or drawer.",
+      "reasoning": "The robot's position continues to suggest it is not engaged in the task of putting a bowl in a drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near a wooden block, not near a bowl or drawer.\",\n      \"reasoning\": \"No bowl or drawer is visible in the frame, and the robot's position does not suggest it is interacting with any bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near a wooden block, without any visible bowl or drawer.\",\n      \"reasoning\": \"Similar to the previous frame, the robot's position and the environment have not changed significantly.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains near the wooden block, with no indication of interaction with a bowl or drawer.\",\n      \"reasoning\": \"The robot's position continues to suggest it is not engaged in the task of putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, with no visible bowl or drawer interaction.\",\n      \"reasoning\": \"The scene is consistent with the previous frames, with no indication that the robot has started the task of putting a bowl in a drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as previous frames, near the wooden block, with no bowl or drawer visible.\",\n      \"reasoning\": \"The lack of any new elements or changes in the robot's position or the environment suggests that the task has not yet begun.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 35.0,
+      "frame_times_sec": [
+        33.0,
+        34.0,
+        35.0,
+        36.0,
+        37.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00033_t33.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is not interacting with the bowl or drawer",
+      "reasoning": "No visible action related to putting the bowl in the drawer",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not interacting with the bowl or drawer\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not interacting with the bowl or drawer\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not interacting with the bowl or drawer\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not interacting with the bowl or drawer\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not interacting with the bowl or drawer\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 36.0,
+      "frame_times_sec": [
+        34.0,
+        35.0,
+        36.0,
+        37.0,
+        38.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00034_t34.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the wooden block, no change in position or environment.",
+      "reasoning": "The robot has not moved to a position where it could interact with a bowl or drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is near a wooden block, not near a bowl or drawer.\",\n      \"reasoning\": \"No bowl or drawer is visible in the frame, and the robot is focused on a wooden block.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, no change in position or environment.\",\n      \"reasoning\": \"The robot has not moved to a position where it could interact with a bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, no change in position or environment.\",\n      \"reasoning\": \"The robot has not moved to a position where it could interact with a bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, no change in position or environment.\",\n      \"reasoning\": \"The robot has not moved to a position where it could interact with a bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, no change in position or environment.\",\n      \"reasoning\": \"The robot has not moved to a position where it could interact with a bowl or drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 37.0,
+      "frame_times_sec": [
+        35.0,
+        36.0,
+        37.0,
+        38.0,
+        39.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00035_t35.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden block, not near the drawer or bowl.",
+      "reasoning": "No action related to putting the bowl in the drawer is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 38.0,
+      "frame_times_sec": [
+        36.0,
+        37.0,
+        38.0,
+        39.0,
+        40.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00036_t36.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot position is similar to frame 37.0, still near the wooden block.",
+      "reasoning": "No visible action related to the bowl or drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 36.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to the bowl or drawer.\"\n    },\n    {\n      \"t\": 37.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position is similar to frame 36.0, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to the bowl or drawer.\"\n    },\n    {\n      \"t\": 38.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position is similar to frame 37.0, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to the bowl or drawer.\"\n    },\n    {\n      \"t\": 39.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position is similar to previous frames, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to the bowl or drawer.\"\n    },\n    {\n      \"t\": 40.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot position is similar to previous frames, still near the wooden block.\",\n      \"reasoning\": \"No visible action related to the bowl or drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 39.0,
+      "frame_times_sec": [
+        37.0,
+        38.0,
+        39.0,
+        40.0,
+        41.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00037_t37.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still near the wooden block, position has not changed significantly.",
+      "reasoning": "Similar to the previous frame, the robot's position relative to the wooden block has not changed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is near a wooden block, not near a bowl or drawer.\",\n      \"reasoning\": \"No bowl or drawer is visible in the frame, and the robot is focused on a wooden block.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, position has not changed significantly.\",\n      \"reasoning\": \"The robot's position relative to the wooden block has not changed, indicating it is not yet engaged in the task.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, position has not changed significantly.\",\n      \"reasoning\": \"Similar to the previous frame, the robot's position relative to the wooden block has not changed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, position has not changed significantly.\",\n      \"reasoning\": \"The robot's position relative to the wooden block remains unchanged, indicating it has not moved to a new location or engaged with a bowl or drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden block, position has not changed significantly.\",\n      \"reasoning\": \"Similar to the previous frames, the robot's position relative to the wooden block has not changed, indicating it has not started the task of putting a bowl in a drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 40.0,
+      "frame_times_sec": [
+        38.0,
+        39.0,
+        40.0,
+        41.0,
+        42.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00038_t38.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot remains in the same position as in the previous frame, still near the wooden block.",
+      "reasoning": "No movement towards the drawer is detected.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, without any movement towards the drawer.\",\n      \"reasoning\": \"No progress is made towards the task.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as in the previous frame, still near the wooden block.\",\n      \"reasoning\": \"No movement towards the drawer is detected.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot position has not changed, still near the wooden block.\",\n      \"reasoning\": \"No action related to the task is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot position is consistent with the previous frames, still near the wooden block and no movement towards the drawer.\",\n      \"reasoning\": \"No progress is made towards the task.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 41.0,
+      "frame_times_sec": [
+        39.0,
+        40.0,
+        41.0,
+        42.0,
+        43.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00039_t39.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden block, not near the drawer or bowl.",
+      "reasoning": "No action related to putting the bowl in the drawer is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No action related to putting the bowl in the drawer is observed.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 42.0,
+      "frame_times_sec": [
+        40.0,
+        41.0,
+        42.0,
+        43.0,
+        44.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00040_t40.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot's position has not changed significantly, and there is no indication of interaction with the drawer or bowl.",
+      "reasoning": "Still no visible action towards putting the bowl in the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"t\": 40.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet, but not actively engaging with any objects.\",\n      \"reasoning\": \"No visible action towards putting the bowl in the drawer.\"\n    },\n    {\n      \"t\": 41.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame, without any significant movement or action.\",\n      \"reasoning\": \"Still no visible action towards putting the bowl in the drawer.\"\n    },\n    {\n      \"t\": 42.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot's position has not changed significantly, and there is no indication of interaction with the drawer or bowl.\",\n      \"reasoning\": \"Still no visible action towards putting the bowl in the drawer.\"\n    },\n    {\n      \"t\": 43.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be in a similar position as in the previous frames, with no clear indication of movement towards the drawer.\",\n      \"reasoning\": \"Still no visible action towards putting the bowl in the drawer.\"\n    },\n    {\n      \"t\": 44.0,\n      \"confidence\": 0,\n      \"observation\": \"Robot's position remains unchanged, and there is no evidence of it placing the bowl in the drawer or closing it.\",\n      \"reasoning\": \"Still no visible action towards putting the bowl in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 43.0,
+      "frame_times_sec": [
+        41.0,
+        42.0,
+        43.0,
+        44.0,
+        45.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00041_t41.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Same as frame 2.",
+      "reasoning": "No change in the robot's position or the environment from frame 2 to frame 3.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not holding any bowl.\",\n      \"reasoning\": \"No bowl is visible in the robot's hand in any of the frames.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is not in the process of putting a bowl in the drawer.\",\n      \"reasoning\": \"The robot's position and orientation do not suggest it is interacting with the drawer or a bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Same as frame 2.\",\n      \"reasoning\": \"No change in the robot's position or the environment from frame 2 to frame 3.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Same as frame 3.\",\n      \"reasoning\": \"No change in the robot's position or the environment from frame 3 to frame 4.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Same as frame 4.\",\n      \"reasoning\": \"No change in the robot's position or the environment from frame 4 to frame 5.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 44.0,
+      "frame_times_sec": [
+        42.0,
+        43.0,
+        44.0,
+        45.0,
+        46.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00042_t42.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot is still positioned near the wooden block, not near the drawer or bowl.",
+      "reasoning": "No visible action related to putting the bowl in the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden block, not near the drawer or bowl.\",\n      \"reasoning\": \"No visible action related to putting the bowl in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 45.0,
+      "frame_times_sec": [
+        43.0,
+        44.0,
+        45.0,
+        46.0,
+        47.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00043_t43.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot still in the same position, with no indication of movement towards the drawer or bowl.",
+      "reasoning": "No visible progression in the task.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not actively engaging with any objects.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame, without any significant action.\",\n      \"reasoning\": \"No change in the robot's position or orientation.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still in the same position, with no indication of movement towards the drawer or bowl.\",\n      \"reasoning\": \"No visible progression in the task.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame, with no significant action.\",\n      \"reasoning\": \"No change in the robot's position or orientation.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still in the same position, with no indication of movement towards the drawer or bowl.\",\n      \"reasoning\": \"No visible progression in the task.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 46.0,
+      "frame_times_sec": [
+        44.0,
+        45.0,
+        46.0,
+        47.0,
+        48.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00044_t44.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot still in the same position, with no indication of movement towards the drawer or bowl.",
+      "reasoning": "No visible movement or interaction with the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not actively engaging with any objects.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame, without any significant action.\",\n      \"reasoning\": \"No change in the robot's position or interaction with the objects.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still in the same position, with no indication of movement towards the drawer or bowl.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be in a similar position, possibly starting to move or observe the area closer.\",\n      \"reasoning\": \"Slight potential for movement, but no definitive action taken yet.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started or continued to move, but still not in a position to place the bowl in the drawer.\",\n      \"reasoning\": \"Still no definitive action taken to place the bowl in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 47.0,
+      "frame_times_sec": [
+        45.0,
+        46.0,
+        47.0,
+        48.0,
+        49.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00045_t45.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot remains in the same position near the wooden piece, no change in action.",
+      "reasoning": "No indication of the robot interacting with the drawer or bowl.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the wooden piece, not near the drawer or bowl.\",\n      \"reasoning\": \"No indication of the robot interacting with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still positioned near the wooden piece, no change in position or action.\",\n      \"reasoning\": \"No indication of the robot interacting with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position near the wooden piece, no change in action.\",\n      \"reasoning\": \"No indication of the robot interacting with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden piece, no change in position or action.\",\n      \"reasoning\": \"No indication of the robot interacting with the drawer or bowl.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is still near the wooden piece, no change in position or action.\",\n      \"reasoning\": \"No indication of the robot interacting with the drawer or bowl.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 48.0,
+      "frame_times_sec": [
+        46.0,
+        47.0,
+        48.0,
+        49.0,
+        50.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00046_t46.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00050_t50.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot still in the same position, without any visible movement towards the drawer.",
+      "reasoning": "No indication of the robot beginning to interact with the drawer.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet but not performing any specific action.\",\n      \"reasoning\": \"No visible movement or interaction with the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame.\",\n      \"reasoning\": \"No significant change in the robot's position or action.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still in the same position, without any visible movement towards the drawer.\",\n      \"reasoning\": \"No indication of the robot beginning to interact with the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame.\",\n      \"reasoning\": \"No significant change in the robot's position or action.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started or continued a movement, but there is no clear evidence of it placing anything in the drawer.\",\n      \"reasoning\": \"While the time has increased, there is no clear indication that the robot has performed the task of putting the bowl in the drawer.\"\n    }\n  ]\n}"
+    },
+    {
+      "center_time_sec": 49.0,
+      "frame_times_sec": [
+        47.0,
+        48.0,
+        49.0,
+        50.0,
+        51.0
+      ],
+      "frame_paths": [
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00047_t47.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00048_t48.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00049_t49.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00050_t50.0s.jpg",
+        "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00051_t51.0s.jpg"
+      ],
+      "confidence": 0,
+      "observation": "Robot still in the same position, with no indication of movement towards the drawer.",
+      "reasoning": "No movement or interaction with the drawer is observed.",
+      "raw_response": "{\n  \"frames\": [\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot is positioned near the cabinet, but no action is evident.\",\n      \"reasoning\": \"No movement or interaction with the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot remains in the same position as the previous frame, with no significant change.\",\n      \"reasoning\": \"No movement or interaction with the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot still in the same position, with no indication of movement towards the drawer.\",\n      \"reasoning\": \"No movement or interaction with the drawer is observed.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot appears to be in a similar position, but\u53ef\u80fd\u6709\u4e00\u4e9b\u5fae\u5c0f\u7684\u79fb\u52a8\u6216\u51c6\u5907\u52a8\u4f5c\u3002\",\n      \"reasoning\": \"While there is no clear movement, the robot may be preparing to interact with the drawer.\"\n    },\n    {\n      \"confidence\": 0,\n      \"observation\": \"Robot may have started or continued to interact with the drawer, but the image does not provide clear evidence of the action.\",\n      \"reasoning\": \"While there is no clear movement, the robot may be in the process of opening\u6216closing the drawer.\"\n    }\n  ]\n}"
+    }
+  ],
+  "outputs": {
+    "directory": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/Hunyuan-standard-Vision",
+    "video_directory": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3",
+    "frames_dir": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames",
+    "plot": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/Hunyuan-standard-Vision/confidence_plot.png",
+    "overlay_video": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/Hunyuan-standard-Vision/confidence_overlay.mp4",
+    "pipeline_log": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/Hunyuan-standard-Vision/pipeline.log",
+    "results_json": "/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/Hunyuan-standard-Vision/results.json"
+  }
+}

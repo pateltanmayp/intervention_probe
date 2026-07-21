@@ -1,0 +1,354 @@
+Discriminator pipeline log
+config: {"model": "Hunyuan-standard-Vision", "sampling_interval": 1.0, "context_size": 5, "output_base_dir": "output", "skip_vlm": false}
+video: /home/clear/openpi/data/libero/videos_libero_10/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3.mp4
+task: put the silver bowl in the bottom drawer of the cabinet and close it
+model: Hunyuan-standard-Vision
+sampling_interval_sec: 1.0
+context_size: 5
+num_batches: 48
+[batch 1/48] t=2.0s  frames=[0.0, 1.0, 2.0, 3.0, 4.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00000_t0.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg']
+  observation: 机器人尚未开始移动
+  reasoning:   在 t=2.0s 时，机器人仍然处于初始位置，没有任何动作迹象。
+  raw_response: {
+  "frames": [
+    {
+      "confidence": 0,
+      "observation": "机器人尚未开始移动",
+      "reasoning": "在 t=0.0s 时，机器人处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "confidence": 0,
+      "observation": "机器人尚未开始移动",
+      "reasoning": "在 t=1.0s 时，机器人仍然处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "confidence": 0,
+      "observation": "机器人尚未开始移动",
+      "reasoning": "在 t=2.0s 时，机器人仍然处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "confidence": 0,
+      "observation": "机器人尚未开始移动或进行任何操作",
+      "reasoning": "在 t=3.0s 时，机器人仍然处于初始位置或略有移动，但没有任何接近或操作抽屉的迹象。"
+    },
+    {
+      "confidence": 0,
+      "observation": "机器人尚未完成任务",
+      "reasoning": "在 t=4.0s 时，机器人仍然没有表现出将银碗放入抽屉或关闭抽屉的动作。"
+    }
+  ]
+}
+
+[batch 2/48] t=3.0s  frames=[1.0, 2.0, 3.0, 4.0, 5.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00001_t1.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg']
+  observation: 机器人未开始动作，碗在桌面上，抽屉关闭。
+  reasoning:   机器人还未开始执行任务。
+  raw_response: {
+  "frames": [
+    {
+      "t": 1.0,
+      "confidence": 0,
+      "observation": "机器人未开始动作，碗在桌面上，抽屉关闭。",
+      "reasoning": "机器人还未开始执行任务。"
+    },
+    {
+      "t": 2.0,
+      "confidence": 0,
+      "observation": "机器人未开始动作，碗在桌面上，抽屉关闭。",
+      "reasoning": "机器人还未开始执行任务。"
+    },
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "机器人未开始动作，碗在桌面上，抽屉关闭。",
+      "reasoning": "机器人还未开始执行任务。"
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人未开始动作，碗在桌面上，抽屉关闭。",
+      "reasoning": "机器人还未开始执行任务。"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人未开始动作，碗在桌面上，抽屉关闭。",
+      "reasoning": "机器人还未开始执行任务。"
+    }
+  ]
+}
+
+[batch 3/48] t=4.0s  frames=[2.0, 3.0, 4.0, 5.0, 6.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00002_t2.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg']
+  observation: 机器人仍未开始移动或操作任何物品
+  reasoning:   在 t=4.0s 时，机器人位置和姿态与之前几帧相同，没有任何动作迹象。
+  raw_response: {
+  "frames": [
+    {
+      "t": 2.0,
+      "confidence": 0,
+      "observation": "机器人尚未开始移动或操作任何物品",
+      "reasoning": "在 t=2.0s 时，机器人处于初始位置，没有任何动作迹象。"
+    },
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或操作任何物品",
+      "reasoning": "在 t=3.0s 时，机器人位置和姿态与 t=2.0s 时相同，没有任何变化。"
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或操作任何物品",
+      "reasoning": "在 t=4.0s 时，机器人位置和姿态与之前几帧相同，没有任何动作迹象。"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动，但仍未接触到银碗或柜子",
+      "reasoning": "在 t=5.0s 时，机器人可能开始移动，但仍未接触到银碗或柜子，动作不明显。"
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人仍未完成任务，可能正在接近或操作银碗",
+      "reasoning": "在 t=6.0s 时，机器人可能正在接近或操作银碗，但任务尚未完成。"
+    }
+  ]
+}
+
+[batch 4/48] t=5.0s  frames=[3.0, 4.0, 5.0, 6.0, 7.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00003_t3.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg']
+  observation: 机器人还未开始移动或操作碗
+  reasoning:   在 t=3.0s 时，机器人似乎还没有开始执行任务。
+  raw_response: {
+  "frames": [
+    {
+      "t": 3.0,
+      "confidence": 0,
+      "observation": "机器人还未开始移动或操作碗",
+      "reasoning": "在 t=3.0s 时，机器人似乎还没有开始执行任务。"
+    },
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或操作碗",
+      "reasoning": "在 t=4.0s 时，机器人仍然没有明显的动作迹象。"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动，但仍未接触到碗或抽屉",
+      "reasoning": "在 t=5.0s 时，机器人可能开始移动，但还没有接触到碗或抽屉。"
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人可能正在接近或操作碗，但仍未看到抽屉关闭",
+      "reasoning": "在 t=6.0s 时，机器人可能正在接近或操作碗，但还没有看到抽屉关闭的迹象。"
+    },
+    {
+      "t": 7.0,
+      "confidence": 0或1,
+      "observation": "机器人可能已经放下碗或正在关闭抽屉",
+      "reasoning": "在 t=7.0s 时，机器人可能已经放下碗或正在关闭抽屉，具体取决于碗的位置和机器人的动作。"
+    }
+  ]
+}
+
+[batch 5/48] t=6.0s  frames=[4.0, 5.0, 6.0, 7.0, 8.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00004_t4.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg']
+  observation: 机器人仍未开始移动或操作碗
+  reasoning:   机器人位置没有变化，仍然处于初始状态或略有移动，但未完成操作
+  raw_response: {
+  "frames": [
+    {
+      "t": 4.0,
+      "confidence": 0,
+      "observation": "机器人尚未开始移动或操作碗",
+      "reasoning": "机器人处于初始位置，没有任何动作迹象"
+    },
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或操作碗",
+      "reasoning": "机器人位置没有变化，仍然处于初始状态"
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始移动或操作碗",
+      "reasoning": "机器人位置没有变化，仍然处于初始状态或略有移动，但未完成操作"
+    },
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "机器人开始接近或操作碗，但尚未完成放置或关闭动作",
+      "reasoning": "机器人位置或姿态有变化，可能开始接近碗或进行初步操作"
+    },
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "机器人可能正在或刚刚完成放置碗的动作，但尚未关闭抽屉",
+      "reasoning": "机器人位置或姿态进一步变化，可能正在放置碗或准备关闭抽屉"
+    }
+  ]
+}
+
+[batch 6/48] t=7.0s  frames=[5.0, 6.0, 7.0, 8.0, 9.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00005_t5.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg']
+  observation: 机器人尚未开始执行任务，碗和其他物品都在原位。
+  reasoning:   在 t=5.0s 时，机器人还没有进行任何动作，场景中没有变化。
+  raw_response: {
+  "frames": [
+    {
+      "t": 5.0,
+      "confidence": 0,
+      "observation": "机器人尚未开始执行任务，碗和其他物品都在原位。",
+      "reasoning": "在 t=5.0s 时，机器人还没有进行任何动作，场景中没有变化。"
+    },
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人仍未开始执行任务，物品位置没有变化。",
+      "reasoning": "在 t=6.0s 时，场景与 t=5.0s 时相同，机器人没有移动或执行任何操作。"
+    },
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动或准备执行任务，但仍未接触到碗或抽屉。",
+      "reasoning": "在 t=7.0s 时，机器人可能开始移动，但还没有明显的动作表明它在执行任务。"
+    },
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "机器人可能正在靠近或接触碗或抽屉，但仍未完成操作。",
+      "reasoning": "在 t=8.0s 时，机器人可能已经开始接近碗或抽屉，但还没有明显的放置或关闭动作。"
+    },
+    {
+      "t": 9.0,
+      "confidence": 0或1,
+      "observation": "机器人可能已经尝试或完成了放置碗在抽屉中的动作，或者仍在进行中。",
+      "reasoning": "在 t=9.0s 时，机器人可能已经完成了放置碗在抽屉中的动作，或者仍在进行该操作。根据图像中的变化，机器人可能在 t=9.0s 时接近或完成了任务。"
+    }
+  ]
+}
+
+[batch 7/48] t=8.0s  frames=[6.0, 7.0, 8.0, 9.0, 10.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00006_t6.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg']
+  observation: 机器人可能仍在移动或准备执行任务，但未看到碗或抽屉的互动。
+  reasoning:   在 t=8.0s 时，机器人可能仍在移动或准备执行任务，但未看到与碗或抽屉的互动。
+  raw_response: {
+  "frames": [
+    {
+      "t": 6.0,
+      "confidence": 0,
+      "observation": "机器人尚未开始执行任务，机械臂未靠近任何碗或抽屉。",
+      "reasoning": "在 t=6.0s 时，机器人还没有开始任何动作，机械臂处于初始位置。"
+    },
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "机器人可能开始移动，但仍未接近目标位置。",
+      "reasoning": "在 t=7.0s 时，机器人可能已经开始移动，但仍未接近碗或抽屉。"
+    },
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "机器人可能仍在移动或准备执行任务，但未看到碗或抽屉的互动。",
+      "reasoning": "在 t=8.0s 时，机器人可能仍在移动或准备执行任务，但未看到与碗或抽屉的互动。"
+    },
+    {
+      "t": 9.0,
+      "confidence": 0,
+      "observation": "机器人可能已经开始接近或接触碗或抽屉，但仍未完成任务。",
+      "reasoning": "在 t=9.0s 时，机器人可能已经开始接近或接触碗或抽屉，但仍未完成任务。"
+    },
+    {
+      "t": 10.0,
+      "confidence": 0,
+      "observation": "机器人可能未完成任务，或任务尚未开始。",
+      "reasoning": "在 t=10.0s 时，机器人可能未完成任务，或任务尚未开始，因为图像中没有显示碗在抽屉中的情景。"
+    }
+  ]
+}
+
+[batch 8/48] t=9.0s  frames=[7.0, 8.0, 9.0, 10.0, 11.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00007_t7.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg']
+  observation: 机器人手臂的位置和姿态与前一帧相似，没有明显的进展。
+  reasoning:   机器人可能仍在准备阶段，未开始或完成放置碗的动作。
+  raw_response: {
+  "frames": [
+    {
+      "t": 7.0,
+      "confidence": 0,
+      "observation": "机器人手臂在操作或靠近某些物体，但没有明显的放置或关闭动作。",
+      "reasoning": "机器人可能正在准备或移动物体，但尚未开始将碗放入抽屉。"
+    },
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "机器人手臂的位置与前一帧相似，没有明显的进展。",
+      "reasoning": "机器人可能仍在准备阶段，未开始或完成放置碗的动作。"
+    },
+    {
+      "t": 9.0,
+      "confidence": 0,
+      "observation": "机器人手臂的位置和姿态与前一帧相似，没有明显的进展。",
+      "reasoning": "机器人可能仍在准备阶段，未开始或完成放置碗的动作。"
+    },
+    {
+      "t": 10.0,
+      "confidence": 0,
+      "observation": "机器人手臂或附近可能有物体移动或变化的迹象，但仍未明确显示放置或关闭动作。",
+      "reasoning": "机器人可能正在移动或调整位置，但尚未完成放置碗的动作。"
+    },
+    {
+      "t": 11.0,
+      "confidence": 0,
+      "observation": "图像中没有明确显示碗被放入抽屉或抽屉被关闭的动作。",
+      "reasoning": "在最后一帧中，没有看到碗或抽屉有明显的变化，表明任务尚未完成。"
+    }
+  ]
+}
+
+[batch 9/48] t=10.0s  frames=[8.0, 9.0, 10.0, 11.0, 12.0]  confidence=0
+  frame_paths: ['/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00008_t8.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00009_t9.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00010_t10.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00011_t11.0s.jpg', '/home/clear/discriminator-test-jonas/output/rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_3/frames/frame_00012_t12.0s.jpg']
+  observation: Robot is still near the wooden pieces and no bowl is visible or in motion.
+  reasoning:   No visible progress towards putting the bowl in the drawer.
+  raw_response: {
+  "frames": [
+    {
+      "t": 8.0,
+      "confidence": 0,
+      "observation": "Robot is positioned near the wooden pieces on the counter but has not yet started the task.",
+      "reasoning": "No visible progress towards putting the bowl in the drawer."
+    },
+    {
+      "t": 9.0,
+      "confidence": 0,
+      "observation": "Robot remains in a similar position as in the previous frame, without any明显的动作 towards the drawer.",
+      "reasoning": "No visible progress towards putting the bowl in the drawer."
+    },
+    {
+      "t": 10.0,
+      "confidence": 0,
+      "observation": "Robot is still near the wooden pieces and no bowl is visible or in motion.",
+      "reasoning": "No visible progress towards putting the bowl in the drawer."
+    },
+    {
+      "t": 11.0,
+      "confidence": 0,
+      "observation": "Robot appears to have moved slightly, but there is no evidence of a bowl being placed in the drawer.",
+      "reasoning": "No visible progress towards putting the bowl in the drawer."
+    },
+    {
+      "t": 12.0,
+      "confidence": 0,
+      "observation": "Robot is still near the wooden pieces and no bowl is visible or in the drawer.",
+      "reasoning": "No visible progress towards putting the bowl in the drawer."
+    }
+  ]
+}
+
