@@ -83,6 +83,41 @@ class ConfusionCounts:
         return self.TP + self.FP + self.FN + self.TN
 
 
+def _score_cache_stem(entry: dict[str, Any], video_path: Path) -> str:
+    """Stable unique stem for VLM score / frame caches.
+
+    Curated manifests use unique video filenames. Uncurated DebounceV2 paths all
+    end in actionVideo_frontview.mp4, so prefer source_run / task+outcome+ep.
+    """
+    source_run = entry.get("source_run")
+    if source_run:
+        return str(source_run)
+    task_slug = entry.get("task_slug")
+    outcome = entry.get("outcome")
+    episode = entry.get("episode")
+    if task_slug and outcome is not None and episode is not None:
+        return f"{task_slug}_{outcome}_ep{episode}"
+    return video_path.stem
+
+
+def _metric_for_plot(value: float | None) -> float:
+    return float("nan") if value is None else float(value)
+
+
+def _annotate_metric_point(ax, x: float, y: float | None, *, color: str, y_offset: int) -> None:
+    if y is None:
+        return
+    ax.annotate(
+        f"{y:.2f}",
+        (x, y),
+        textcoords="offset points",
+        xytext=(0, y_offset),
+        ha="center",
+        fontsize=8,
+        color=color,
+    )
+
+
 def load_manifest(manifest_path: Path) -> list[dict]:
     manifest_path = manifest_path.resolve()
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -1571,8 +1606,10 @@ def plot_metrics_vs_n(
         return
 
     ns = sorted(int(n) for n in results_by_n)
-    accuracies = [results_by_n[str(n)]["metrics"]["accuracy"] for n in ns]
-    f1_scores = [results_by_n[str(n)]["metrics"]["f1"] for n in ns]
+    accuracies_raw = [results_by_n[str(n)]["metrics"]["accuracy"] for n in ns]
+    f1_scores_raw = [results_by_n[str(n)]["metrics"]["f1"] for n in ns]
+    accuracies = [_metric_for_plot(v) for v in accuracies_raw]
+    f1_scores = [_metric_for_plot(v) for v in f1_scores_raw]
 
     model = summary.get("model", "unknown")
     scoring_mode = summary.get("scoring_mode", "binary")
@@ -1614,9 +1651,9 @@ def plot_metrics_vs_n(
             label="Random confidence — F1",
         )
 
-    for n, acc, f1 in zip(ns, accuracies, f1_scores):
-        ax.annotate(f"{acc:.2f}", (n, acc), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=8, color=ACCURACY_COLOR)
-        ax.annotate(f"{f1:.2f}", (n, f1), textcoords="offset points", xytext=(0, -12), ha="center", fontsize=8, color=F1_COLOR)
+    for n, acc, f1 in zip(ns, accuracies_raw, f1_scores_raw):
+        _annotate_metric_point(ax, n, acc, color=ACCURACY_COLOR, y_offset=8)
+        _annotate_metric_point(ax, n, f1, color=F1_COLOR, y_offset=-12)
 
     ax.set_xlabel("Consecutive low-confidence batches (n)")
     ax.set_ylabel("Score")
@@ -1651,8 +1688,10 @@ def plot_metrics_vs_window(
         return
 
     window_ns = sorted(int(w) for w in results_by_window)
-    accuracies = [results_by_window[str(w)]["metrics"]["accuracy"] for w in window_ns]
-    f1_scores = [results_by_window[str(w)]["metrics"]["f1"] for w in window_ns]
+    accuracies_raw = [results_by_window[str(w)]["metrics"]["accuracy"] for w in window_ns]
+    f1_scores_raw = [results_by_window[str(w)]["metrics"]["f1"] for w in window_ns]
+    accuracies = [_metric_for_plot(v) for v in accuracies_raw]
+    f1_scores = [_metric_for_plot(v) for v in f1_scores_raw]
 
     model = summary.get("model", "unknown")
     scoring_mode = summary.get("scoring_mode", "binary")
@@ -1694,25 +1733,9 @@ def plot_metrics_vs_window(
         color=F1_COLOR,
     )
 
-    for w, acc, f1 in zip(window_ns, accuracies, f1_scores):
-        ax.annotate(
-            f"{acc:.2f}",
-            (w, acc),
-            textcoords="offset points",
-            xytext=(0, 8),
-            ha="center",
-            fontsize=8,
-            color=ACCURACY_COLOR,
-        )
-        ax.annotate(
-            f"{f1:.2f}",
-            (w, f1),
-            textcoords="offset points",
-            xytext=(0, -12),
-            ha="center",
-            fontsize=8,
-            color=F1_COLOR,
-        )
+    for w, acc, f1 in zip(window_ns, accuracies_raw, f1_scores_raw):
+        _annotate_metric_point(ax, w, acc, color=ACCURACY_COLOR, y_offset=8)
+        _annotate_metric_point(ax, w, f1, color=F1_COLOR, y_offset=-12)
 
     ax.set_xlabel("Moving window size (past n frames)")
     ax.set_ylabel("Score")
@@ -2814,30 +2837,43 @@ def run_experiment(
 
     for entry in manifest_entries:
         video_path = Path(entry["path"])
-        stem = video_path.stem
+        stem = _score_cache_stem(entry, video_path)
         score_path = vlm_scores_dir / f"{stem}.json"
 
         cached = None if force_rescore else _load_cached_video_score(score_path)
         if cached is not None:
             video_result = cached
+            # Keep cache identity aligned with unique stem (uncurated shared basenames).
+            video_result.video_name = f"{stem}{video_path.suffix}"
+            video_result.task_slug = entry["task_slug"]
+            video_result.ground_truth_outcome = entry["outcome"]
+            video_result.ground_truth_failed = entry["outcome"] == "failure"
         else:
+            if not video_path.is_file() or video_path.stat().st_size == 0:
+                print(f"Skipping {stem}: missing or empty video ({video_path})")
+                continue
             if score_path.exists() and not force_rescore:
-                print(f"Re-scoring {video_path.name} (cached score missing or corrupt) ...")
+                print(f"Re-scoring {stem} (cached score missing or corrupt) ...")
             else:
-                print(f"Scoring {video_path.name} ...")
+                print(f"Scoring {stem} ...")
             frames_dir = frames_root / stem
-            video_result = score_video_full(
-                video_path,
-                entry["task"],
-                model=model,
-                frames_dir=frames_dir,
-                interval_sec=interval_sec,
-                batch_size=batch_size,
-                scoring_mode=scoring_mode,
-                confidence_threshold=confidence_thresholds[0],
-                skip_vlm=skip_vlm,
-                semantic_context=semantic_context,
-            )
+            try:
+                video_result = score_video_full(
+                    video_path,
+                    entry["task"],
+                    model=model,
+                    frames_dir=frames_dir,
+                    interval_sec=interval_sec,
+                    batch_size=batch_size,
+                    scoring_mode=scoring_mode,
+                    confidence_threshold=confidence_thresholds[0],
+                    skip_vlm=skip_vlm,
+                    semantic_context=semantic_context,
+                )
+            except (FileNotFoundError, RuntimeError, OSError) as exc:
+                print(f"Skipping {stem}: unreadable video ({exc})")
+                continue
+            video_result.video_name = f"{stem}{video_path.suffix}"
             video_result.task_slug = entry["task_slug"]
             video_result.ground_truth_outcome = entry["outcome"]
             video_result.ground_truth_failed = entry["outcome"] == "failure"

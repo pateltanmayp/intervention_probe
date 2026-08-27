@@ -1,9 +1,19 @@
 # Large experiment outputs — do not push
 experiments/
 
-# Large rebuilt DebounceV2 bundles (not under datasets/)
-DebounceV2Data_binary_label/
-DebounceV2Data_soft_label_1frame/
+# Rebuilt DebounceV2 feature/label bundles (100 MB – 3 GB each)
+DebounceV2Data*/
+
+# Robot-state dataset bundles
+datasets/
+
+# Model checkpoints and tensor bundles anywhere in the tree
+*.pt
+*.pth
+
+# Rendered videos and overlays
+*.mp4
+videos/
 
 # Python
 **/__pycache__/

@@ -232,19 +232,27 @@ def main() -> None:
             for n, result in sorted(results_by_n.items(), key=lambda item: int(item[0])):
                 counts = result["overall"]
                 metrics = result["metrics"]
+                f1 = metrics["f1"]
+                f1_str = f"{f1:.3f}" if f1 is not None else "None"
+                acc = metrics["accuracy"]
+                acc_str = f"{acc:.3f}" if acc is not None else "None"
                 print(
                     f"    n={n}: TP={counts['TP']} FP={counts['FP']} "
                     f"FN={counts['FN']} TN={counts['TN']} "
-                    f"acc={metrics['accuracy']:.3f} f1={metrics['f1']:.3f}"
+                    f"acc={acc_str} f1={f1_str}"
                 )
     else:
         for n, result in summary["results_by_n"].items():
             counts = result["overall"]
             metrics = result["metrics"]
+            acc = metrics["accuracy"]
+            f1 = metrics["f1"]
+            acc_str = f"{acc:.3f}" if acc is not None else "None"
+            f1_str = f"{f1:.3f}" if f1 is not None else "None"
             print(
                 f"  n={n}: TP={counts['TP']} FP={counts['FP']} "
                 f"FN={counts['FN']} TN={counts['TN']} "
-                f"acc={metrics['accuracy']}"
+                f"acc={acc_str} f1={f1_str}"
             )
 
 
