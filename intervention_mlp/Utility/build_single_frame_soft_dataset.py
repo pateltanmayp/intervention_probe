@@ -79,6 +79,31 @@ def onesided_gaussian_labels(
     return y.astype(np.float32)
 
 
+def time_to_intervention_targets(
+    times: np.ndarray,
+    intervention_times: list[float],
+    *,
+    horizon: float,
+    gamma: float | None = None,
+    fps: float = 3.0,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Return ``(1 - min(t* - t, H) / H, keep)`` with ``keep`` False after t*.
+
+    With ``gamma`` the target is instead ``gamma ** ((t* - t) * fps)``, i.e.
+    ``(1 - V) / 2`` for the HJ value ``V = 1 - 2 gamma^tau`` under l = +1/-1.
+    Runs without intervention get target 0 and keep every frame.
+    """
+    if not intervention_times:
+        return np.zeros(len(times), dtype=np.float32), np.ones(len(times), dtype=bool)
+    first = float(min(intervention_times))
+    keep = times <= first + 1e-9
+    if gamma is not None:
+        frames = np.clip(first - times, 0.0, None) * fps
+        return np.power(gamma, frames).astype(np.float32), keep
+    remaining = np.clip(first - times, 0.0, horizon)
+    return (1.0 - remaining / horizon).astype(np.float32), keep
+
+
 def frame_keep_mask(
     times: np.ndarray,
     intervention_times: list[float],

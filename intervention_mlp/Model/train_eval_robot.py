@@ -98,6 +98,18 @@ def predict_probs(model: nn.Module, X: torch.Tensor, device: torch.device) -> to
     return torch.sigmoid(model(X.to(device)).cpu())
 
 
+def _sigmoid_mse(
+    model: nn.Module,
+    X: torch.Tensor,
+    y: torch.Tensor,
+    device: torch.device,
+) -> float:
+    model.eval()
+    with torch.no_grad():
+        probs = torch.sigmoid(model(X.to(device)).cpu())
+    return float(((probs - y.float()) ** 2).mean().item())
+
+
 def _split_metrics(
     model: nn.Module,
     X: torch.Tensor,
@@ -138,15 +150,29 @@ def train_model(
     Xte: torch.Tensor | None = None,
     yte: torch.Tensor | None = None,
     thr_step: float = 0.02,
+    loss: str = "bce",
 ) -> list[dict[str, Any]]:
-    if ytr.dtype.is_floating_point:
-        n_pos = float(ytr.sum().item())
-        n_neg = float((1.0 - ytr).clamp(min=0).sum().item())
+    """``loss="bce"``: weighted BCE, best epoch by val F1.
+    ``loss="mse"``: MSE on sigmoid outputs (regression in [0, 1]), best epoch by val MSE.
+    """
+    if loss == "bce":
+        if ytr.dtype.is_floating_point:
+            n_pos = float(ytr.sum().item())
+            n_neg = float((1.0 - ytr).clamp(min=0).sum().item())
+        else:
+            n_pos = float((ytr == 1).sum().item())
+            n_neg = float((ytr == 0).sum().item())
+        pos_weight = torch.tensor([n_neg / max(n_pos, 1e-6)], device=device)
+        print(f"pos_weight={pos_weight.item():.3f}  (train pos_mass={n_pos:.1f}, neg_mass={n_neg:.1f})")
+        criterion = nn.BCEWithLogitsLoss(pos_weight=pos_weight)
+    elif loss == "mse":
+        mse = nn.MSELoss()
+
+        def criterion(logits: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+            return mse(torch.sigmoid(logits), target)
     else:
-        n_pos = float((ytr == 1).sum().item())
-        n_neg = float((ytr == 0).sum().item())
-    pos_weight = torch.tensor([n_neg / max(n_pos, 1e-6)], device=device)
-    print(f"pos_weight={pos_weight.item():.3f}  (train pos_mass={n_pos:.1f}, neg_mass={n_neg:.1f})")
+        raise ValueError(f"unknown loss {loss!r}")
+    select_metric = "val_f1" if loss == "bce" else "val_mse"
 
     loader = DataLoader(
         TensorDataset(Xtr, ytr),
@@ -154,13 +180,12 @@ def train_model(
         shuffle=True,
         pin_memory=(device.type == "cuda"),
     )
-    criterion = nn.BCEWithLogitsLoss(pos_weight=pos_weight)
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=epochs)
     use_amp = device.type == "cuda"
     scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
 
-    best_f1 = -1.0
+    best_score = -float("inf")
     best_state: dict[str, torch.Tensor] | None = None
     best_epoch = -1
     no_improve = 0
@@ -176,11 +201,11 @@ def train_model(
             yb = yb.to(device, non_blocking=True)
             optimizer.zero_grad(set_to_none=True)
             with torch.amp.autocast("cuda", enabled=use_amp):
-                loss = criterion(model(xb), yb)
-            scaler.scale(loss).backward()
+                batch_loss = criterion(model(xb), yb)
+            scaler.scale(batch_loss).backward()
             scaler.step(optimizer)
             scaler.update()
-            running += loss.item() * xb.size(0)
+            running += batch_loss.item() * xb.size(0)
         scheduler.step()
         train_loss_avg = running / len(ytr)
 
@@ -196,6 +221,8 @@ def train_model(
             row.update(
                 _split_metrics(model, Xva, yva, device, thr_step=thr_step, prefix="val")
             )
+            if loss == "mse":
+                row["val_mse"] = _sigmoid_mse(model, Xva, yva, device)
         if has_test:
             row.update(
                 _split_metrics(model, Xte, yte, device, thr_step=thr_step, prefix="test")
@@ -225,9 +252,10 @@ def train_model(
             print(" | ".join(parts))
 
         if has_val:
-            score = float(row.get("val_f1", float("nan")))
-            if score > best_f1 + 1e-5:
-                best_f1, best_epoch = score, epoch
+            value = float(row.get(select_metric, float("nan")))
+            score = value if loss == "bce" else -value
+            if score > best_score + 1e-5:
+                best_score, best_epoch = score, epoch
                 best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
                 no_improve = 0
             else:
@@ -235,13 +263,16 @@ def train_model(
                 if patience and no_improve >= patience:
                     print(
                         f"Early stopping at epoch {epoch} "
-                        f"(best {best_epoch}, val_f1 {best_f1:.4f})."
+                        f"(best {best_epoch}, {select_metric} {abs(best_score):.4f})."
                     )
                     break
 
     if best_state is not None:
         model.load_state_dict(best_state)
-        print(f"Loaded best val model (epoch {best_epoch}, val_f1 {best_f1:.4f}).")
+        print(
+            f"Loaded best val model (epoch {best_epoch}, "
+            f"{select_metric} {abs(best_score):.4f})."
+        )
     return history
 
 

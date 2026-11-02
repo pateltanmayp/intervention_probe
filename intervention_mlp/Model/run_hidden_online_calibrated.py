@@ -71,6 +71,7 @@ from intervention_mlp.Utility.build_single_frame_soft_dataset import (
     build_or_load_full_inference_bundle,
     onesided_gaussian_labels,
     soft_gaussian_labels,
+    time_to_intervention_targets,
 )
 from intervention_mlp.Utility.features import (
     apply_feature_norm,
@@ -91,10 +92,11 @@ from intervention_mlp.Utility.online_calibration import (
     sweep_static_threshold,
 )
 
+# Built by Utility/build_resample_robot_features.py.
 DEFAULT_DATA = (
     REPO_ROOT
-    / "DebounceV2Data_soft_label_1frame"
-    / "libero10v2_debounce_1frame_h1024_softgauss.pt"
+    / "DebounceV2Data_resample_robot"
+    / "current_delta_resample_robot_h2076.pt"
 )
 DEFAULT_OUTPUT = (
     REPO_ROOT / "experiments" / "HiddenMLP" / "online_calibrated_1frame_soft"
@@ -195,6 +197,29 @@ def curves_from_json(rows: list[dict[str, Any]]) -> list[EpisodeCurve]:
 # --------------------------------------------------------------------------- #
 # Phase 1: train folds and cache per-episode score curves
 # --------------------------------------------------------------------------- #
+def check_stored_labels(
+    meta: dict[str, Any],
+    episode_ids: np.ndarray,
+    intervention_times: dict[str, list[float]],
+    stored_y: torch.Tensor,
+) -> np.ndarray:
+    """Rebuild the stored Gaussian and return frame times.
+
+    A mismatch means frame times and annotations are misaligned, so any
+    relabeling would be wrong too.
+    """
+    times = np.asarray(meta["sample_time_sec"], dtype=np.float64)
+    stored_sigma = float(meta["gaussian_sigma_sec"])
+    gauss = np.zeros(len(times), dtype=np.float32)
+    for name, its in intervention_times.items():
+        m = episode_ids == name
+        gauss[m] = soft_gaussian_labels(times[m], its, sigma=stored_sigma)
+    err = float(np.abs(gauss - stored_y.numpy()).max())
+    if err > 1e-5:
+        raise ValueError(f"rebuilt Gaussian labels differ from bundle y (max |Δ|={err:.3g})")
+    return times
+
+
 def onesided_labels(
     meta: dict[str, Any],
     episode_ids: np.ndarray,
@@ -203,23 +228,34 @@ def onesided_labels(
     *,
     sigma: float,
 ) -> torch.Tensor:
-    """Relabel every frame with the one-sided target.
-
-    The stored Gaussian is rebuilt first; a mismatch means frame times and
-    annotations are misaligned, so the new labels would be wrong too.
-    """
-    times = np.asarray(meta["sample_time_sec"], dtype=np.float64)
-    stored_sigma = float(meta["gaussian_sigma_sec"])
-    gauss = np.zeros(len(times), dtype=np.float32)
+    """Relabel every frame with the one-sided target."""
+    times = check_stored_labels(meta, episode_ids, intervention_times, stored_y)
     y = np.zeros(len(times), dtype=np.float32)
     for name, its in intervention_times.items():
         m = episode_ids == name
-        gauss[m] = soft_gaussian_labels(times[m], its, sigma=stored_sigma)
         y[m] = onesided_gaussian_labels(times[m], its, sigma=sigma)
-    err = float(np.abs(gauss - stored_y.numpy()).max())
-    if err > 1e-5:
-        raise ValueError(f"rebuilt Gaussian labels differ from bundle y (max |Δ|={err:.3g})")
     return torch.from_numpy(y)
+
+
+def tti_labels(
+    meta: dict[str, Any],
+    episode_ids: np.ndarray,
+    intervention_times: dict[str, list[float]],
+    stored_y: torch.Tensor,
+    *,
+    horizon: float,
+    gamma: float | None = None,
+) -> tuple[torch.Tensor, np.ndarray]:
+    """Time-to-intervention targets and the training-row mask (drops frames after t*)."""
+    times = check_stored_labels(meta, episode_ids, intervention_times, stored_y)
+    y = np.zeros(len(times), dtype=np.float32)
+    keep = np.ones(len(times), dtype=bool)
+    for name, its in intervention_times.items():
+        m = episode_ids == name
+        y[m], keep[m] = time_to_intervention_targets(
+            times[m], its, horizon=horizon, gamma=gamma, fps=float(meta["fps"])
+        )
+    return torch.from_numpy(y), keep
 
 
 def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any]:
@@ -269,10 +305,17 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
         human_first[name] = float(min(its)) if its else None
     has_intervention = {n: human_first[n] is not None for n in episode_names}
 
+    train_keep = np.ones(len(y), dtype=bool)
     if args.label_rule == "onesided":
         y = onesided_labels(
             meta, episode_ids, intervention_times, y, sigma=args.label_sigma
         )
+    elif args.label_rule in ("tti", "hj"):
+        y, train_keep = tti_labels(
+            meta, episode_ids, intervention_times, y, horizon=args.tti_horizon,
+            gamma=args.hj_gamma if args.label_rule == "hj" else None,
+        )
+    loss = "mse" if args.label_rule in ("tti", "hj") else "bce"
 
     print(f"Device: {device} | arch={args.arch} | label_rule={args.label_rule}")
     print(
@@ -283,8 +326,8 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
     def fit_fold(
         tr_set: set[str], va_set: set[str], te_names: list[str], tag: str
     ) -> dict[str, Any]:
-        tr_mask = np.isin(episode_ids, list(tr_set))
-        va_mask = np.isin(episode_ids, list(va_set))
+        tr_mask = np.isin(episode_ids, list(tr_set)) & train_keep
+        va_mask = np.isin(episode_ids, list(va_set)) & train_keep
         tr_t = torch.from_numpy(tr_mask)
         Xn, mean, std = normalize_train_stats(feats, tr_t)
         Xtr, ytr = Xn[tr_t], y[tr_t]
@@ -316,6 +359,7 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
             patience=args.patience,
             log_every=args.log_every,
             thr_step=args.thr_step,
+            loss=loss,
         )
         save_epoch_metrics(
             history, out / "log" / tag / "epoch_metrics", title_suffix=tag
@@ -396,6 +440,10 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
             "seed": args.seed,
             "label_rule": args.label_rule,
             "label_sigma": args.label_sigma if args.label_rule == "onesided" else None,
+            "tti_horizon_sec": args.tti_horizon if args.label_rule == "tti" else None,
+            "hj_gamma": args.hj_gamma if args.label_rule == "hj" else None,
+            "fps": float(meta["fps"]),
+            "loss": loss,
             "feature_meta": {
                 key: meta.get(key)
                 for key in (
@@ -780,11 +828,17 @@ def main() -> None:
     p.add_argument("--inference-data", type=Path, default=None)
     p.add_argument(
         "--label-rule",
-        choices=("bundle", "onesided"),
+        choices=("bundle", "onesided", "tti", "hj"),
         default="bundle",
-        help="'bundle' trains on the dataset's stored y; 'onesided' holds y=1 after t*.",
+        help=(
+            "'bundle' trains on the dataset's stored y; 'onesided' holds y=1 after t*; "
+            "'tti' regresses 1 - min(t*-t, H)/H with MSE, dropping frames after t*; "
+            "'hj' does the same with gamma^(frames to t*)."
+        ),
     )
     p.add_argument("--label-sigma", type=float, default=1.0)
+    p.add_argument("--tti-horizon", type=float, default=5.0, help="H in seconds for 'tti'.")
+    p.add_argument("--hj-gamma", type=float, default=0.9, help="Per-frame discount for 'hj'.")
     p.add_argument(
         "--retrain", action="store_true",
         help="Retrain even if score_curves.pt already exists.",
