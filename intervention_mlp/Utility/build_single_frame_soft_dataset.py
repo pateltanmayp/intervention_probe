@@ -63,6 +63,22 @@ def soft_gaussian_labels(
     return y.astype(np.float32)
 
 
+def onesided_gaussian_labels(
+    times: np.ndarray,
+    intervention_times: list[float],
+    *,
+    sigma: float,
+) -> np.ndarray:
+    """Gaussian rise into the first intervention, held at 1 from then on."""
+    y = np.zeros(len(times), dtype=np.float64)
+    if not intervention_times or sigma <= 0:
+        return y.astype(np.float32)
+    first = float(min(intervention_times))
+    y = np.exp(-((times - first) ** 2) / (2.0 * sigma * sigma))
+    y[times >= first] = 1.0
+    return y.astype(np.float32)
+
+
 def frame_keep_mask(
     times: np.ndarray,
     intervention_times: list[float],

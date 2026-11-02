@@ -69,6 +69,8 @@ from intervention_mlp.Model.train_eval_robot import (
 from intervention_mlp.Utility.build_intervention_dataset import collect_intervention_times
 from intervention_mlp.Utility.build_single_frame_soft_dataset import (
     build_or_load_full_inference_bundle,
+    onesided_gaussian_labels,
+    soft_gaussian_labels,
 )
 from intervention_mlp.Utility.features import (
     apply_feature_norm,
@@ -193,6 +195,33 @@ def curves_from_json(rows: list[dict[str, Any]]) -> list[EpisodeCurve]:
 # --------------------------------------------------------------------------- #
 # Phase 1: train folds and cache per-episode score curves
 # --------------------------------------------------------------------------- #
+def onesided_labels(
+    meta: dict[str, Any],
+    episode_ids: np.ndarray,
+    intervention_times: dict[str, list[float]],
+    stored_y: torch.Tensor,
+    *,
+    sigma: float,
+) -> torch.Tensor:
+    """Relabel every frame with the one-sided target.
+
+    The stored Gaussian is rebuilt first; a mismatch means frame times and
+    annotations are misaligned, so the new labels would be wrong too.
+    """
+    times = np.asarray(meta["sample_time_sec"], dtype=np.float64)
+    stored_sigma = float(meta["gaussian_sigma_sec"])
+    gauss = np.zeros(len(times), dtype=np.float32)
+    y = np.zeros(len(times), dtype=np.float32)
+    for name, its in intervention_times.items():
+        m = episode_ids == name
+        gauss[m] = soft_gaussian_labels(times[m], its, sigma=stored_sigma)
+        y[m] = onesided_gaussian_labels(times[m], its, sigma=sigma)
+    err = float(np.abs(gauss - stored_y.numpy()).max())
+    if err > 1e-5:
+        raise ValueError(f"rebuilt Gaussian labels differ from bundle y (max |Δ|={err:.3g})")
+    return torch.from_numpy(y)
+
+
 def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any]:
     """Train LOTO folds (+ a random split) and cache every episode's score curve.
 
@@ -231,14 +260,21 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
     )
 
     human_first: dict[str, float | None] = {}
+    intervention_times: dict[str, list[float]] = {}
     for name in episode_names:
         its = collect_intervention_times(
             source_dir / name / "timestamp_annotations.json", streams=streams
         )
+        intervention_times[name] = its
         human_first[name] = float(min(its)) if its else None
     has_intervention = {n: human_first[n] is not None for n in episode_names}
 
-    print(f"Device: {device} | arch={args.arch}")
+    if args.label_rule == "onesided":
+        y = onesided_labels(
+            meta, episode_ids, intervention_times, y, sigma=args.label_sigma
+        )
+
+    print(f"Device: {device} | arch={args.arch} | label_rule={args.label_rule}")
     print(
         f"Episodes {len(episode_names)} ({sum(has_intervention.values())} intervened) "
         f"| train frames {len(feats)} | full-video frames {len(feats_inf)}"
@@ -358,6 +394,8 @@ def train_and_cache_curves(args: argparse.Namespace, out: Path) -> dict[str, Any
             "weight_decay": args.weight_decay,
             "batch_size": args.batch_size,
             "seed": args.seed,
+            "label_rule": args.label_rule,
+            "label_sigma": args.label_sigma if args.label_rule == "onesided" else None,
             "feature_meta": {
                 key: meta.get(key)
                 for key in (
@@ -740,6 +778,13 @@ def main() -> None:
     )
     p.add_argument("--skip-random-split", action="store_true")
     p.add_argument("--inference-data", type=Path, default=None)
+    p.add_argument(
+        "--label-rule",
+        choices=("bundle", "onesided"),
+        default="bundle",
+        help="'bundle' trains on the dataset's stored y; 'onesided' holds y=1 after t*.",
+    )
+    p.add_argument("--label-sigma", type=float, default=1.0)
     p.add_argument(
         "--retrain", action="store_true",
         help="Retrain even if score_curves.pt already exists.",
