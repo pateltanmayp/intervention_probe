@@ -38,7 +38,7 @@ from typing import Any, Callable, Sequence
 
 import numpy as np
 
-from intervention_mlp.Model.train_eval_robot import f1_from_counts, timed_label
+from intervention_mlp.Model.train_eval_robot import TIME_EPS, f1_from_counts, timed_label
 
 # Update θ in this direction after each FP subtype / miss.
 #   fp_no_human : fired on a successful episode      -> too eager, raise θ
@@ -126,7 +126,7 @@ def grid_counts(
     """
     has_m = ~np.isnan(model_times)  # (E, T)
     has_h = ~np.isnan(human_times)[:, None]  # (E, 1)
-    within = np.abs(model_times - human_times[:, None]) <= k
+    within = np.abs(model_times - human_times[:, None]) <= k + TIME_EPS
     tp = has_h & has_m & within
     tn = ~has_h & ~has_m
     fp = has_m & (~has_h | ~within)

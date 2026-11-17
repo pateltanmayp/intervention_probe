@@ -306,6 +306,10 @@ def first_positive_time(
     return None
 
 
+# Slack for |model - human| <= k: ties on the 3 Hz frame grid must not depend on float rounding.
+TIME_EPS = 1e-9
+
+
 def timed_label(
     *, human_t: float | None, model_t: float | None, k: float
 ) -> str:
@@ -321,14 +325,14 @@ def timed_label(
     """
     human = human_t is not None
     model = model_t is not None
-    if human and model and abs(model_t - human_t) <= k:
+    if human and model and abs(model_t - human_t) <= k + TIME_EPS:
         return "TP"
     if not human and not model:
         return "TN"
     if model and (
         not human
-        or (model_t < human_t and (human_t - model_t) > k)  # earlier, outside k
-        or (model_t > human_t and (model_t - human_t) > k)  # later, outside k
+        or (model_t < human_t and (human_t - model_t) > k + TIME_EPS)  # earlier, outside k
+        or (model_t > human_t and (model_t - human_t) > k + TIME_EPS)  # later, outside k
     ):
         return "FP"
     return "FN"  # human intervened but model did not
