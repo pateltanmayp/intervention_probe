@@ -2,7 +2,7 @@
 
 Samples failed episodes (seed fixed): --n real wrong_plate failures (data/real_cup3_nonear.npz, skipping the first-half
 episodes and every episode named in cup_labels.py / plot_real_paper_paths.py, which the real rule was tuned or shown on),
-and --n sim release and --n sim slip failures of the five reported tasks (data/dataset_9task216_plus_pp.npz, spread
+and --n sim release and --n sim slip failures of the five reported tasks (data/dataset_9task216.npz, spread
 evenly over the tasks). Writes, in a shuffled order with ids H01, H02, ...:
 
     <out>/sheet.csv        what the annotator gets: id, video, domain, instruction, failure type, empty t_fail_s / t_int_s
@@ -45,7 +45,7 @@ def sample_real(rng, n):
 
 
 def sample_sim(rng, n, kind):
-    E = json.loads(str(np.load("data/dataset_9task216_plus_pp.npz")["episodes"]))
+    E = json.loads(str(np.load("data/dataset_9task216.npz")["episodes"]))
     per = np.full(len(SIM_TASKS), n // len(SIM_TASKS))
     per[rng.choice(len(SIM_TASKS), n % len(SIM_TASKS), replace=False)] += 1
     out = []

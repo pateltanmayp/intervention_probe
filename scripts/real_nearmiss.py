@@ -1,7 +1,7 @@
 """Copy of a cup labels file with every success whose hand comes within half the plate-centre distance (22 cm) of the
 pink centre, between the final grasp and the release, set to kind near_miss (build_real_dataset.py leaves those out).
 This made labels/cup_in_plate_plates_farther_apart_full_nonear.json, the 287-episode real set in the paper (31 near
-misses). Recovered from the session scratchpad (cup3/nearmiss.py).
+misses).
 
     third_party/RoboLab/.venv/bin/python scripts/real_nearmiss.py labels/cup_in_plate_plates_farther_apart_full.json \
         labels/cup_in_plate_plates_farther_apart_full_nonear.json

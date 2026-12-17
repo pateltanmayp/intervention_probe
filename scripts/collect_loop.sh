@@ -1,14 +1,10 @@
 #!/usr/bin/env bash
-# Collect the dataset: cycle through the tasks in chunks of $CHUNK episodes. Each chunk gets its own
-# seed (so starting poses differ) and folder third_party/RoboLab/output/$SUB/<task>_s<seed> (SUB=collect by
-# default; set SUB=screen for pilots that should stay out of the dataset). INSTR=<type> uses that instruction
-# type for every task instead of the per-task EXTRA flags; POSE="--init-pose-noise ..." replaces the per-task
-# --init-pose-noise (e.g. to also pass --init-pose-objects / --init-pose-workspace). TASK_DIRS="benchmark $PWD/tasks"
-# also finds the tasks defined in this repo's tasks/ folder. SEED=<n> starts the chunk seeds above n (default: above the
-# highest seed already in $SUB), so a new SUB topping up an earlier collection keeps folder names unique.
-# Starts the feature server if it is not up. Stops when output/collect/STOP exists, every task has
-# $TARGET episodes (or its own target from $TARGETS_FILE, lines "<task> <n>", re-read before every chunk),
-# free disk drops below 300 GB, or 3 chunks in a row add no episodes. Progress: output/collect/status.txt.
+# Collect episodes with scripts/collect.py: cycle through $TASKS in chunks of $CHUNK episodes, each chunk with its own
+# seed (above the highest seed already in $SUB, or above $SEED) in third_party/RoboLab/output/$SUB/<task>_s<seed>.
+# Specific instructions and --init-pose-noise 0.02 by default (INSTR=<type> / POSE="<flags>" override them);
+# TASK_DIRS="benchmark $PWD/tasks" adds this repo's tasks/. Starts the feature server if needed. Stops when every task
+# has $TARGET episodes (or its line "<task> <n>" in $TARGETS_FILE), output/$SUB/STOP exists, free disk falls below
+# 300 GB, or 3 chunks in a row add nothing. Progress in output/$SUB/status.txt.
 set -uo pipefail
 source "$(dirname "$0")/../env.sh"
 SUB=${SUB:-collect}
@@ -19,8 +15,8 @@ CHUNK=${CHUNK:-15}
 TARGET=${TARGET:-207}
 TARGETS_FILE=${TARGETS_FILE:+$(realpath "$TARGETS_FILE")}  # absolute: the loop runs from third_party/RoboLab
 read -ra TASKS <<< "${TASKS:-CannedFoodInBinTask SauceBottlesCrateTask YogurtInBowlTask}"
-declare -A EXTRA=([YogurtInBowlTask]="--instruction-type specific" [CannedFoodInBinTask]="--instruction-type specific" [SauceBottlesCrateTask]="--instruction-type specific" [CoffeePotInBinTask]="--instruction-type specific" [MustardInRightBinTask]="--instruction-type specific" [MustardInLeftBinTask]="--instruction-type specific" [ToyInBinTask]="--instruction-type specific")
-declare -A NOISE=()  # per-task --init-pose-noise override (m); default 0.02
+declare -A EXTRA=([YogurtInBowlTask]="--instruction-type specific" [CannedFoodInBinTask]="--instruction-type specific" [SauceBottlesCrateTask]="--instruction-type specific" [MustardInRightBinTask]="--instruction-type specific" [MustardInLeftBinTask]="--instruction-type specific")
+declare -A NOISE=()  # per-task --init-pose-noise (m); default 0.02
 
 status() { echo "$(date '+%F %T') $*" >> "$LOG/status.txt"; }
 count() { cat "$OUT/$1"_s*/episode_results.jsonl 2>/dev/null | wc -l; }

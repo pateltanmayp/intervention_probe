@@ -16,6 +16,7 @@ import argparse
 import json
 from pathlib import Path
 
+import cv2
 import matplotlib
 import numpy as np
 
@@ -24,14 +25,24 @@ import matplotlib.pyplot as plt
 
 from cup_labels import OVER, SCENES
 from paper_layout import fit, rect
-from plot_real_labels import frame
 from real_labels import OPEN, executed, releases
+from real_mcap import read_topic
 
 EXAMPLES = ["20261126_120838", "20261126_120244", "20261126_162733"]
 INT_C, FAIL_C, SUCC_C = "black", "tab:red", "tab:green"
 PAGE_PT = {"carry": (233.26, 205.392), "examples": (213.111, 210.993)}   # v1 pages (w, h)
 INK_PT = {"carry": (7.08, 7.80, 6.84, 8.52), "examples": (7.68, 6.60, 6.48, 6.72)}   # v1 white margins: l, r, t, b
 CAM_X, CAM_BOTTOM = (85, 560), 388   # (b): columns and bottom row of the camera crop (the height follows the panels)
+
+
+CROP = (slice(250, 640), slice(400, 1000))   # exterior camera rows / columns showing both plates
+
+
+def frame(mcap, t):
+    """Exterior camera frame at episode time t (the recorder stores RGB, so cv2's decode gives RGB)."""
+    ims = [m for _, m in read_topic(mcap, "/camera/exterior/image")]
+    ts = np.array([m.episode_time_ns for m in ims]) / 1e9
+    return cv2.imdecode(np.frombuffer(ims[min(np.searchsorted(ts, t), len(ims) - 1)].data, np.uint8), 1)[CROP]
 
 
 def carry(root, e, v):

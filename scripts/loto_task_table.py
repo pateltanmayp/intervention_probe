@@ -1,18 +1,12 @@
-"""Dataset size and per-task LOTO performance of train_detector.py runs, averaged over seeds.
+"""Per-task and pooled results of leave-one-task-out train_detector.py runs, mean and sd over seeds.
 
-Episodes kept are the run's: successes plus failures of kinds not in --drop-kinds (no_event / excluded episodes
-are never scored). Per task (= LOTO fold) and pooled over tasks, at +-k s: episode counts tp / tn / fp / fn as
-train_detector.outcomes (tp = first alarm within k of t_int, tn = success without an alarm, fn = failure
-without an alarm, fp = any other alarm), then accuracy, F1, precision tp/(tp+fp), recall tp/(tp+fn) (as in the
-paper), on-time tp/failures, success false-alarm rate, balanced (tn/successes + tp/failures)/2 and the
-never-alarm accuracy (= success share of the scored episodes; policy_success_rate = successes / every episode
-collected for the task; success_rate_scored = successes / scored episodes). Tasks get paper names (NAMES; task_id
-keeps the RoboLab / dataset name). Metrics are computed per seed and averaged over all seeds of all runs given (sd = over
-seeds); pooled = counts summed over tasks within a seed. With --calibrate N, the N calibration successes of each
-held-out task are counted in the dataset columns but not in the metrics (never_alarm included).
+Scored episodes are the run's: successes plus failures of kinds not in --drop-kinds. Per held-out task and pooled
+(counts summed over tasks within a seed), at +-k s: tp / tn / fp / fn as in train_detector.py, accuracy, F1,
+precision tp / (tp + fp), recall tp / (tp + fn), on-time tp / failures, success false-alarm rate, balanced accuracy
+and never-alarm accuracy, plus dataset counts. Tasks get their paper names (NAMES).
 
-    third_party/RoboLab/.venv/bin/python scripts/loto_task_table.py output/detector/sim9/release_slip \
-        output/detector/sim9/release_slip_s2 --out output/detector/sim9/task_table_k1.csv
+    third_party/RoboLab/.venv/bin/python scripts/loto_task_table.py output/detector/sim5_final/seeds54_56 \
+        output/detector/sim5_final/seeds57_59 --k 1 --out output/detector/sim5_final/task_table_k1.csv
 """
 import argparse
 import collections
@@ -68,10 +62,9 @@ def task_table(a, tasks, seeds, E, rows, k, report=None):
         n_succ = sum(E[i]["outcome"] == "success" for i in kept)
         n_fail = len(kept) - n_succ
         folds = shown if t == "ALL" else [t]
-        n_cal = a.get("calibrate", 0) * len(folds)   # --calibrate: successes per held-out task used, not tested
         c = np.array([[sum(s[f][key][q] for f in folds) for q in COUNTS] for s in seeds], float)
-        assert np.all(c.sum(1) == len(kept) - n_cal), "episode counts differ from the run's"
-        m = metrics(c, n_succ - n_cal, n_fail)
+        assert np.all(c.sum(1) == len(kept)), "episode counts differ from the run's"
+        m = metrics(c, n_succ, n_fail)
         row = {"task": paper_name(t), "task_id": t, "collected": len(mine),   # every episode run, incl. dropped kinds, excluded, no_event
                "policy_success_rate": n_succ / len(mine),
                "success_rate_scored": n_succ / len(kept),          # successes / (successes + kept-kind failures)
@@ -80,7 +73,6 @@ def task_table(a, tasks, seeds, E, rows, k, report=None):
                "near_miss_episodes": sum(bool(E[i]["near_miss_steps"]) for i in kept),
                "decision_steps": int(rows[kept].sum()),
                "left_out": len(mine) - len(kept),
-               "calibration_successes": n_cal,
                **{q: float(c[:, j].mean()) for j, q in enumerate(COUNTS)}}
         for name, v in m.items():
             row[name], row[name + "_sd"] = float(np.mean(v)), float(np.std(v))
@@ -100,7 +92,7 @@ def main():
     args = ap.parse_args()
     a, tasks, seeds, E, rows = load(args.runs, args.data)
     print(f"{len(seeds)} seeds; data {a['data']}; dropped kinds {a['drop_kinds']}; features {a['features']}; "
-          f"ensemble {a['ensemble']}; norm {a['norm']}; +-{args.k} s")
+          f"ensemble {a['ensemble']}; +-{args.k} s")
     out, kept_kinds = task_table(a, tasks, seeds, E, rows, args.k, args.report)
     out = [{k: v for k, v in r.items() if not k.endswith("_seeds")} for r in out]
 

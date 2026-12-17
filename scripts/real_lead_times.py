@@ -1,6 +1,6 @@
 """Per-seed real-robot metrics at k = 1 s and warning lead times (t_fail - first alarm) behind the paper's numbers:
 mean and sd over the 6 seeds of accuracy, F1, precision, recall, on-time, success false alarms, the share of failures
-warned >= 1, 2, 3 s ahead and the median lead. Recovered from the session scratchpad (real_sd.py).
+warned >= 1, 2, 3 s ahead and the median lead.
 
     third_party/RoboLab/.venv/bin/python scripts/real_lead_times.py
 """

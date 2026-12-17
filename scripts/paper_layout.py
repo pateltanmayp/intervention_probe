@@ -33,3 +33,12 @@ def page_figure(page):
     """Figure of page = (w, h) pt with one axes, to be laid out by fit."""
     fig = plt.figure(figsize=(page[0] / 72, page[1] / 72))
     return fig, fig.add_axes([0, 0, 1, 1])
+
+
+def paper_axes(page, left, right, top, bottom):
+    """Figure of page = (w, h) pt with one axes whose edges are at fixed pt from the page's top-left corner, top and
+    right spines hidden."""
+    fig = plt.figure(figsize=(page[0] / 72, page[1] / 72))
+    ax = fig.add_axes(rect(page, left, right, top, bottom))
+    ax.spines[["top", "right"]].set_visible(False)
+    return fig, ax
