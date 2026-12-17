@@ -1,31 +1,6 @@
-# Large experiment outputs — do not push
-experiments/
-
-# Rebuilt DebounceV2 feature/label bundles (100 MB – 3 GB each)
-DebounceV2Data*/
-
-# Robot-state dataset bundles
-datasets/
-
-# Model checkpoints and tensor bundles anywhere in the tree
-*.pt
-*.pth
-
-# Rendered videos and overlays
-*.mp4
-videos/
-
-# Python
-**/__pycache__/
-*.py[cod]
-*$py.class
-.Python
-*.egg-info/
-.venv/
-venv/
-
-# Editor / OS
-.DS_Store
-.idea/
-.vscode/
-*.swp
+third_party/
+.cache/
+data/
+output/
+__pycache__/
+*.pyc

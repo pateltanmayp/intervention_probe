@@ -1,7 +1,0 @@
-{
-  "model": "gpt-4o",
-  "sampling_interval": 1.0,
-  "context_size": 5,
-  "output_base_dir": "output",
-  "skip_vlm": false
-}

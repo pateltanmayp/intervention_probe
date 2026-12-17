@@ -1,0 +1,773 @@
+[
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 6.4,
+  "intervention_t": 2.67,
+  "rule": "off_path",
+  "region_t": 2.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 2,
+  "kind": "knock",
+  "failure_t": 6.73,
+  "intervention_t": 6.73,
+  "rule": "none",
+  "region_t": 6.73,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 22.07,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 7.0,
+  "intervention_t": 2.33,
+  "rule": "off_path",
+  "region_t": 2.33,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 10,
+  "kind": "slip",
+  "failure_t": 15.67,
+  "intervention_t": 15.67,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 12.0,
+  "intervention_t": 2.6,
+  "rule": "off_path",
+  "region_t": 2.6,
+  "approach_t": 9.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 13,
+  "kind": "release",
+  "failure_t": 7.8,
+  "intervention_t": 7.8,
+  "rule": "none",
+  "region_t": 7.8,
+  "approach_t": 6.6,
+  "plan_t": 7.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s101",
+  "run": 14,
+  "kind": "slip",
+  "failure_t": 20.13,
+  "intervention_t": 20.13,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 4,
+  "kind": "knock",
+  "failure_t": 6.2,
+  "intervention_t": 6.2,
+  "rule": "none",
+  "region_t": 6.2,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 7.73,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 6,
+  "kind": "slip",
+  "failure_t": 29.2,
+  "intervention_t": 29.2,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 7,
+  "kind": "release",
+  "failure_t": 23.93,
+  "intervention_t": 23.0,
+  "rule": "planned_open",
+  "region_t": 23.93,
+  "approach_t": 22.33,
+  "plan_t": 23.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 14.4,
+  "intervention_t": 14.4,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 8.6,
+  "intervention_t": 4.13,
+  "rule": "off_path",
+  "region_t": 4.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 12,
+  "kind": "knock",
+  "failure_t": 30.93,
+  "intervention_t": 30.93,
+  "rule": "none",
+  "region_t": 30.93,
+  "approach_t": 27.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s105",
+  "run": 14,
+  "kind": "knock",
+  "failure_t": 11.4,
+  "intervention_t": 11.4,
+  "rule": "none",
+  "region_t": 11.4,
+  "approach_t": 2.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 0,
+  "kind": "knock",
+  "failure_t": 23.47,
+  "intervention_t": 23.47,
+  "rule": "none",
+  "region_t": 23.47,
+  "approach_t": 17.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 1,
+  "kind": "slip",
+  "failure_t": 34.13,
+  "intervention_t": 34.13,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 2,
+  "kind": "slip",
+  "failure_t": 20.47,
+  "intervention_t": 20.47,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 3,
+  "kind": "knock",
+  "failure_t": 21.93,
+  "intervention_t": 21.93,
+  "rule": "none",
+  "region_t": 21.93,
+  "approach_t": 17.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 4,
+  "kind": "slip",
+  "failure_t": 8.13,
+  "intervention_t": 8.13,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 6,
+  "kind": "release",
+  "failure_t": 16.2,
+  "intervention_t": 16.0,
+  "rule": "planned_open",
+  "region_t": 16.2,
+  "approach_t": 14.93,
+  "plan_t": 16.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 8.67,
+  "intervention_t": 1.27,
+  "rule": "off_path",
+  "region_t": 1.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s109",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 7.67,
+  "intervention_t": 3.67,
+  "rule": "off_path",
+  "region_t": 3.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 0,
+  "kind": "knock",
+  "failure_t": 16.0,
+  "intervention_t": 16.0,
+  "rule": "none",
+  "region_t": 16.0,
+  "approach_t": 11.67
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 17.13,
+  "intervention_t": 1.6,
+  "rule": "off_path",
+  "region_t": 1.6,
+  "approach_t": 13.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 56.07,
+  "intervention_t": 56.07,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 9,
+  "kind": "release",
+  "failure_t": 35.0,
+  "intervention_t": 34.33,
+  "rule": "planned_open",
+  "region_t": 35.0,
+  "approach_t": 31.73,
+  "plan_t": 34.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 6.13,
+  "intervention_t": 3.53,
+  "rule": "off_path",
+  "region_t": 3.53,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s112",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 8.07,
+  "intervention_t": 1.4,
+  "rule": "off_path",
+  "region_t": 1.4,
+  "approach_t": 7.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s113",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 24.4,
+  "intervention_t": 24.4,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s114",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 24.33,
+  "intervention_t": 24.33,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s114",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 19.0,
+  "intervention_t": 2.8,
+  "rule": "off_path",
+  "region_t": 2.8,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 13.53,
+  "intervention_t": 13.53,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 10.0,
+  "intervention_t": 9.33,
+  "rule": "planned_open",
+  "region_t": 10.0,
+  "approach_t": 1.0,
+  "plan_t": 9.33
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 2,
+  "kind": "release",
+  "failure_t": 8.0,
+  "intervention_t": 8.0,
+  "rule": "none",
+  "region_t": 8.0,
+  "approach_t": 1.0,
+  "plan_t": 8.0
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 3,
+  "kind": "release",
+  "failure_t": 8.0,
+  "intervention_t": 7.67,
+  "rule": "planned_open",
+  "region_t": 8.0,
+  "approach_t": 7.2,
+  "plan_t": 7.67
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 4,
+  "kind": "slip",
+  "failure_t": 8.07,
+  "intervention_t": 8.07,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 6,
+  "kind": "release",
+  "failure_t": 9.53,
+  "intervention_t": 9.0,
+  "rule": "planned_open",
+  "region_t": 9.53,
+  "approach_t": 6.8,
+  "plan_t": 9.0
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 7,
+  "kind": "slip",
+  "failure_t": 8.2,
+  "intervention_t": 8.2,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 6.73,
+  "intervention_t": 6.73,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 10,
+  "kind": "release",
+  "failure_t": 10.0,
+  "intervention_t": 9.67,
+  "rule": "planned_open",
+  "region_t": 10.0,
+  "approach_t": 1.0,
+  "plan_t": 9.67
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 11,
+  "kind": "slip",
+  "failure_t": 9.53,
+  "intervention_t": 9.53,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 12,
+  "kind": "slip",
+  "failure_t": 7.6,
+  "intervention_t": 7.6,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 13,
+  "kind": "release",
+  "failure_t": 11.0,
+  "intervention_t": 10.67,
+  "rule": "planned_open",
+  "region_t": 11.0,
+  "approach_t": 1.0,
+  "plan_t": 10.67
+ },
+ {
+  "folder": "MustardInLeftBinTask_s104",
+  "run": 14,
+  "kind": "release",
+  "failure_t": 7.0,
+  "intervention_t": 7.0,
+  "rule": "none",
+  "region_t": 7.0,
+  "approach_t": 1.0,
+  "plan_t": 7.0
+ },
+ {
+  "folder": "MustardInLeftBinTask_s108",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 11.2,
+  "intervention_t": 11.2,
+  "rule": "none"
+ },
+ {
+  "folder": "MustardInLeftBinTask_s108",
+  "run": 2,
+  "kind": "release",
+  "failure_t": 11.0,
+  "intervention_t": 11.0,
+  "rule": "none",
+  "region_t": 11.0,
+  "approach_t": 8.0,
+  "plan_t": 11.0
+ },
+ {
+  "folder": "MustardInLeftBinTask_s108",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 27.73,
+  "intervention_t": 27.73,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s102",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 8.4,
+  "intervention_t": 8.4,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s102",
+  "run": 1,
+  "kind": "slip",
+  "failure_t": 34.33,
+  "intervention_t": 34.33,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s102",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 6.2,
+  "intervention_t": 6.2,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s102",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 7.73,
+  "intervention_t": 7.73,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s106",
+  "run": 1,
+  "kind": "slip",
+  "failure_t": 5.87,
+  "intervention_t": 5.87,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s106",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 12.67,
+  "intervention_t": 12.67,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s106",
+  "run": 6,
+  "kind": "knock",
+  "failure_t": 24.07,
+  "intervention_t": 23.27,
+  "rule": "off_path_approach",
+  "region_t": 23.27,
+  "approach_t": 22.0
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s106",
+  "run": 7,
+  "kind": "release",
+  "failure_t": 19.0,
+  "intervention_t": 19.0,
+  "rule": "none",
+  "region_t": 19.0,
+  "approach_t": 15.0,
+  "plan_t": 19.0
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s110",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 35.33,
+  "intervention_t": 35.33,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s110",
+  "run": 5,
+  "kind": "slip",
+  "failure_t": 21.27,
+  "intervention_t": 21.27,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s110",
+  "run": 6,
+  "kind": "slip",
+  "failure_t": 8.33,
+  "intervention_t": 8.33,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s110",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 6.67,
+  "intervention_t": 6.67,
+  "rule": "none"
+ },
+ {
+  "folder": "SauceBottlesCrateTask_s110",
+  "run": 11,
+  "kind": "slip",
+  "failure_t": 11.87,
+  "intervention_t": 11.87,
+  "rule": "none"
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 13.8,
+  "intervention_t": 13.0,
+  "rule": "planned_open",
+  "region_t": 13.8,
+  "approach_t": 12.47,
+  "plan_t": 13.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 3,
+  "kind": "knock",
+  "failure_t": 6.0,
+  "intervention_t": 6.0,
+  "rule": "none",
+  "region_t": 6.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 5,
+  "kind": "release",
+  "failure_t": 25.0,
+  "intervention_t": 25.0,
+  "rule": "none",
+  "region_t": 25.0,
+  "approach_t": 22.93,
+  "plan_t": 25.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 8,
+  "kind": "release",
+  "failure_t": 18.67,
+  "intervention_t": 17.33,
+  "rule": "planned_open",
+  "region_t": 18.67,
+  "approach_t": 15.93,
+  "plan_t": 17.33
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 10,
+  "kind": "knock",
+  "failure_t": 4.53,
+  "intervention_t": 4.53,
+  "rule": "none",
+  "region_t": 4.53,
+  "approach_t": 3.93
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 12,
+  "kind": "release",
+  "failure_t": 20.67,
+  "intervention_t": 20.67,
+  "rule": "none",
+  "region_t": 20.67,
+  "approach_t": 17.13,
+  "plan_t": 20.67
+ },
+ {
+  "folder": "YogurtInBowlTask_s103",
+  "run": 14,
+  "kind": "slip",
+  "failure_t": 14.8,
+  "intervention_t": 14.8,
+  "rule": "none"
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 0,
+  "kind": "knock",
+  "failure_t": 6.73,
+  "intervention_t": 6.73,
+  "rule": "none",
+  "region_t": 6.73,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 7.93,
+  "intervention_t": 7.0,
+  "rule": "planned_open",
+  "region_t": 7.93,
+  "approach_t": 1.0,
+  "plan_t": 7.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 4,
+  "kind": "release",
+  "failure_t": 6.0,
+  "intervention_t": 6.0,
+  "rule": "none",
+  "region_t": 6.0,
+  "approach_t": 1.0,
+  "plan_t": 6.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 5,
+  "kind": "release",
+  "failure_t": 7.0,
+  "intervention_t": 6.33,
+  "rule": "planned_open",
+  "region_t": 7.0,
+  "approach_t": 1.0,
+  "plan_t": 6.33
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 10,
+  "kind": "release",
+  "failure_t": 7.4,
+  "intervention_t": 7.0,
+  "rule": "planned_open",
+  "region_t": 7.4,
+  "approach_t": 5.4,
+  "plan_t": 7.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 11,
+  "kind": "release",
+  "failure_t": 15.0,
+  "intervention_t": 15.0,
+  "rule": "none",
+  "region_t": 15.0,
+  "approach_t": 13.67,
+  "plan_t": 15.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s107",
+  "run": 12,
+  "kind": "release",
+  "failure_t": 9.0,
+  "intervention_t": 8.67,
+  "rule": "planned_open",
+  "region_t": 9.0,
+  "approach_t": 7.6,
+  "plan_t": 8.67
+ },
+ {
+  "folder": "YogurtInBowlTask_s111",
+  "run": 0,
+  "kind": "release",
+  "failure_t": 11.4,
+  "intervention_t": 11.0,
+  "rule": "planned_open",
+  "region_t": 11.4,
+  "approach_t": 9.93,
+  "plan_t": 11.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s111",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 4.07,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s111",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 14.87,
+  "intervention_t": 14.87,
+  "rule": "none"
+ },
+ {
+  "folder": "YogurtInBowlTask_s111",
+  "run": 4,
+  "kind": "release",
+  "failure_t": 11.0,
+  "intervention_t": 11.0,
+  "rule": "none",
+  "region_t": 11.0,
+  "approach_t": 8.93,
+  "plan_t": 11.0
+ },
+ {
+  "folder": "YogurtInBowlTask_s111",
+  "run": 6,
+  "kind": "slip",
+  "failure_t": 14.4,
+  "intervention_t": 14.4,
+  "rule": "none"
+ }
+]

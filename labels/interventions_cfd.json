@@ -1,0 +1,1626 @@
+[
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 38.4,
+  "intervention_t": 36.67,
+  "rule": "nearer_object",
+  "region_t": 38.4,
+  "approach_t": 34.93,
+  "nearer_t": 36.67
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 15.87,
+  "intervention_t": 12.6,
+  "rule": "off_path",
+  "region_t": 12.6,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 5,
+  "kind": "slip",
+  "failure_t": 58.07,
+  "intervention_t": 58.07,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 6,
+  "kind": "knock",
+  "failure_t": 8.2,
+  "intervention_t": 8.2,
+  "rule": "none",
+  "region_t": 8.2,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 15.27,
+  "intervention_t": 3.47,
+  "rule": "off_path",
+  "region_t": 3.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 8,
+  "kind": "release",
+  "failure_t": 17.33,
+  "intervention_t": 17.33,
+  "rule": "none",
+  "region_t": 17.33,
+  "approach_t": 11.6,
+  "plan_t": 17.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 6.0,
+  "intervention_t": 5.8,
+  "rule": "off_path",
+  "region_t": 5.8,
+  "approach_t": 3.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 10,
+  "kind": "release",
+  "failure_t": 45.0,
+  "intervention_t": 45.0,
+  "rule": "none",
+  "region_t": 45.0,
+  "approach_t": 43.93,
+  "plan_t": 45.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 31.0,
+  "intervention_t": 22.0,
+  "rule": "off_path",
+  "region_t": 22.0,
+  "approach_t": 19.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s1",
+  "run": 12,
+  "kind": "knock",
+  "failure_t": 22.2,
+  "intervention_t": 22.2,
+  "rule": "none",
+  "region_t": 22.2,
+  "approach_t": 19.73
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 7.0,
+  "intervention_t": 2.6,
+  "rule": "off_path",
+  "region_t": 2.6,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 4.4,
+  "intervention_t": 2.4,
+  "rule": "nearer_object",
+  "region_t": 4.4,
+  "approach_t": 1.0,
+  "nearer_t": 2.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 10.0,
+  "intervention_t": 2.4,
+  "rule": "off_path",
+  "region_t": 2.4,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 5,
+  "kind": "knock",
+  "failure_t": 6.47,
+  "intervention_t": 6.47,
+  "rule": "none",
+  "region_t": 6.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 6,
+  "kind": "knock",
+  "failure_t": 55.07,
+  "intervention_t": 55.07,
+  "rule": "none",
+  "region_t": 55.07,
+  "approach_t": 45.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 4.27,
+  "intervention_t": 3.4,
+  "rule": "nearer_object",
+  "region_t": 4.27,
+  "approach_t": 1.0,
+  "nearer_t": 3.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 10,
+  "kind": "knock",
+  "failure_t": 6.87,
+  "intervention_t": 6.87,
+  "rule": "none",
+  "region_t": 6.87,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 6.0,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 8.73,
+  "intervention_t": 4.27,
+  "rule": "off_path",
+  "region_t": 4.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 9.8,
+  "intervention_t": 5.0,
+  "rule": "nearer_object",
+  "region_t": 9.8,
+  "approach_t": 1.0,
+  "nearer_t": 5.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s10",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 9.27,
+  "intervention_t": 1.27,
+  "rule": "off_path",
+  "region_t": 1.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 6.33,
+  "intervention_t": 3.4,
+  "rule": "off_path",
+  "region_t": 3.4,
+  "approach_t": 4.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 20.73,
+  "intervention_t": 20.73,
+  "rule": "none",
+  "region_t": 20.73,
+  "approach_t": 19.93,
+  "plan_t": 20.73
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 2,
+  "kind": "release",
+  "failure_t": 48.47,
+  "intervention_t": 47.67,
+  "rule": "planned_open",
+  "region_t": 48.47,
+  "approach_t": 27.73,
+  "plan_t": 47.67
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 23.0,
+  "intervention_t": 20.67,
+  "rule": "nearer_object",
+  "region_t": 23.0,
+  "approach_t": 9.93,
+  "nearer_t": 20.67
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 9.73,
+  "intervention_t": 5.8,
+  "rule": "off_path",
+  "region_t": 5.8,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 7.33,
+  "intervention_t": 5.4,
+  "rule": "nearer_object",
+  "region_t": 7.33,
+  "approach_t": 4.4,
+  "nearer_t": 5.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 23.0,
+  "intervention_t": 23.0,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 5.0,
+  "intervention_t": 1.33,
+  "rule": "off_path",
+  "region_t": 1.33,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s11",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 5.4,
+  "intervention_t": 2.93,
+  "rule": "nearer_object",
+  "region_t": 5.4,
+  "approach_t": 1.0,
+  "nearer_t": 2.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 8.4,
+  "intervention_t": 2.73,
+  "rule": "off_path",
+  "region_t": 2.73,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 35.4,
+  "intervention_t": 9.47,
+  "rule": "off_path",
+  "region_t": 9.47,
+  "approach_t": 31.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 19.0,
+  "intervention_t": 8.73,
+  "rule": "off_path",
+  "region_t": 8.73,
+  "approach_t": 11.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 7.0,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 20.4,
+  "intervention_t": 18.93,
+  "rule": "nearer_object",
+  "region_t": 20.4,
+  "approach_t": 17.93,
+  "nearer_t": 18.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 11.93,
+  "intervention_t": 5.6,
+  "rule": "off_path",
+  "region_t": 5.6,
+  "approach_t": 7.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 16.0,
+  "intervention_t": 8.27,
+  "rule": "off_path",
+  "region_t": 8.27,
+  "approach_t": 7.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 11,
+  "kind": "slip",
+  "failure_t": 36.93,
+  "intervention_t": 36.93,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 21.0,
+  "intervention_t": 11.33,
+  "rule": "off_path",
+  "region_t": 11.33,
+  "approach_t": 16.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s12",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 12.0,
+  "intervention_t": 9.27,
+  "rule": "off_path",
+  "region_t": 9.27,
+  "approach_t": 8.6
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 7.33,
+  "intervention_t": 4.13,
+  "rule": "off_path",
+  "region_t": 4.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 18.8,
+  "intervention_t": 11.6,
+  "rule": "off_path",
+  "region_t": 11.6,
+  "approach_t": 11.13
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 12.87,
+  "intervention_t": 7.13,
+  "rule": "off_path",
+  "region_t": 7.13,
+  "approach_t": 5.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 9.33,
+  "intervention_t": 3.27,
+  "rule": "off_path",
+  "region_t": 3.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 11,
+  "kind": "slip",
+  "failure_t": 17.0,
+  "intervention_t": 17.0,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s13",
+  "run": 14,
+  "kind": "slip",
+  "failure_t": 8.0,
+  "intervention_t": 8.0,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 8.47,
+  "intervention_t": 5.8,
+  "rule": "off_path",
+  "region_t": 5.8,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 50.07,
+  "intervention_t": 50.07,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 4,
+  "kind": "release",
+  "failure_t": 10.0,
+  "intervention_t": 10.0,
+  "rule": "none",
+  "region_t": 10.0,
+  "approach_t": 7.87,
+  "plan_t": 10.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 7.0,
+  "intervention_t": 2.27,
+  "rule": "off_path",
+  "region_t": 2.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 10.0,
+  "intervention_t": 3.87,
+  "rule": "off_path",
+  "region_t": 3.87,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 10.0,
+  "intervention_t": 4.87,
+  "rule": "off_path",
+  "region_t": 4.87,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 4.87,
+  "intervention_t": 1.67,
+  "rule": "off_path",
+  "region_t": 1.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 54.07,
+  "intervention_t": 24.6,
+  "rule": "nearer_object",
+  "region_t": 54.07,
+  "approach_t": 52.0,
+  "nearer_t": 24.6
+ },
+ {
+  "folder": "CannedFoodInBinTask_s14",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 14.0,
+  "intervention_t": 5.53,
+  "rule": "off_path",
+  "region_t": 5.53,
+  "approach_t": 9.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 16.6,
+  "intervention_t": 16.6,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 6.67,
+  "intervention_t": 2.13,
+  "rule": "off_path",
+  "region_t": 2.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 2,
+  "kind": "knock",
+  "failure_t": 28.53,
+  "intervention_t": 28.53,
+  "rule": "none",
+  "region_t": 28.53,
+  "approach_t": 24.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 4,
+  "kind": "release",
+  "failure_t": 41.47,
+  "intervention_t": 41.0,
+  "rule": "planned_open",
+  "region_t": 41.47,
+  "approach_t": 33.73,
+  "plan_t": 41.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 26.53,
+  "intervention_t": 12.27,
+  "rule": "off_path",
+  "region_t": 12.27,
+  "approach_t": 21.47
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 3.27,
+  "intervention_t": 2.53,
+  "rule": "nearer_object",
+  "region_t": 3.27,
+  "approach_t": 1.0,
+  "nearer_t": 2.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 4.67,
+  "intervention_t": 2.4,
+  "rule": "nearer_object",
+  "region_t": 4.67,
+  "approach_t": 1.0,
+  "nearer_t": 2.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 19.0,
+  "intervention_t": 2.47,
+  "rule": "off_path",
+  "region_t": 2.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 13.0,
+  "intervention_t": 3.67,
+  "rule": "off_path",
+  "region_t": 3.67,
+  "approach_t": 10.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 11,
+  "kind": "knock",
+  "failure_t": 5.6,
+  "intervention_t": 5.6,
+  "rule": "none",
+  "region_t": 5.6,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 7.13,
+  "intervention_t": 6.2,
+  "rule": "nearer_object",
+  "region_t": 7.13,
+  "approach_t": 1.0,
+  "nearer_t": 6.2
+ },
+ {
+  "folder": "CannedFoodInBinTask_s15",
+  "run": 13,
+  "kind": "release",
+  "failure_t": 19.73,
+  "intervention_t": 19.73,
+  "rule": "none",
+  "region_t": 19.73,
+  "approach_t": 17.93,
+  "plan_t": 19.73
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 34.53,
+  "intervention_t": 7.0,
+  "rule": "off_path",
+  "region_t": 7.0,
+  "approach_t": 1.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 1,
+  "kind": "knock",
+  "failure_t": 3.67,
+  "intervention_t": 3.67,
+  "rule": "none",
+  "region_t": 3.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 21.33,
+  "intervention_t": 21.13,
+  "rule": "off_path",
+  "region_t": 21.13,
+  "approach_t": 20.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 3,
+  "kind": "slip",
+  "failure_t": 15.4,
+  "intervention_t": 15.4,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 12.47,
+  "intervention_t": 4.33,
+  "rule": "nearer_object",
+  "region_t": 12.47,
+  "approach_t": 9.8,
+  "nearer_t": 4.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 7,
+  "kind": "knock",
+  "failure_t": 13.33,
+  "intervention_t": 13.33,
+  "rule": "none",
+  "region_t": 13.33,
+  "approach_t": 9.47
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 22.2,
+  "intervention_t": 22.2,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 18.0,
+  "intervention_t": 2.67,
+  "rule": "off_path",
+  "region_t": 2.67,
+  "approach_t": 14.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 31.0,
+  "intervention_t": 7.47,
+  "rule": "off_path",
+  "region_t": 7.47,
+  "approach_t": 24.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 12.33,
+  "intervention_t": 5.67,
+  "rule": "off_path",
+  "region_t": 5.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 13,
+  "kind": "release",
+  "failure_t": 13.0,
+  "intervention_t": 13.0,
+  "rule": "none",
+  "region_t": 13.0,
+  "approach_t": 11.93,
+  "plan_t": 13.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s16",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 5.93,
+  "intervention_t": 1.0,
+  "rule": "off_path",
+  "region_t": 1.0,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 0,
+  "kind": "release",
+  "failure_t": 23.93,
+  "intervention_t": 23.0,
+  "rule": "planned_open",
+  "region_t": 23.93,
+  "approach_t": 18.93,
+  "plan_t": 23.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 1,
+  "kind": "slip",
+  "failure_t": 15.67,
+  "intervention_t": 15.67,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 7.67,
+  "intervention_t": 4.47,
+  "rule": "off_path",
+  "region_t": 4.47,
+  "approach_t": 1.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 5.8,
+  "intervention_t": 1.4,
+  "rule": "off_path",
+  "region_t": 1.4,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 9.13,
+  "intervention_t": 3.93,
+  "rule": "off_path",
+  "region_t": 3.93,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 8.93,
+  "intervention_t": 2.67,
+  "rule": "off_path",
+  "region_t": 2.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 7,
+  "kind": "slip",
+  "failure_t": 9.13,
+  "intervention_t": 9.13,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s17",
+  "run": 8,
+  "kind": "slip",
+  "failure_t": 44.0,
+  "intervention_t": 44.0,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 0,
+  "kind": "slip",
+  "failure_t": 25.4,
+  "intervention_t": 25.4,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 8.13,
+  "intervention_t": 6.87,
+  "rule": "nearer_object",
+  "region_t": 8.13,
+  "approach_t": 1.0,
+  "nearer_t": 6.87
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 2,
+  "kind": "release",
+  "failure_t": 50.07,
+  "intervention_t": 50.0,
+  "rule": "planned_open",
+  "region_t": 50.07,
+  "approach_t": 46.4,
+  "plan_t": 50.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 9.87,
+  "intervention_t": 3.4,
+  "rule": "off_path",
+  "region_t": 3.4,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 6.4,
+  "intervention_t": 2.2,
+  "rule": "off_path",
+  "region_t": 2.2,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 11.8,
+  "intervention_t": 3.33,
+  "rule": "off_path",
+  "region_t": 3.33,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 6,
+  "kind": "release",
+  "failure_t": 15.47,
+  "intervention_t": 15.47,
+  "rule": "none",
+  "region_t": 15.47,
+  "approach_t": 6.67,
+  "plan_t": 15.47
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 11.0,
+  "intervention_t": 5.53,
+  "rule": "off_path",
+  "region_t": 5.53,
+  "approach_t": 3.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 11,
+  "kind": "knock",
+  "failure_t": 52.67,
+  "intervention_t": 51.93,
+  "rule": "off_path_approach",
+  "region_t": 12.93,
+  "approach_t": 51.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s2",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 9.33,
+  "intervention_t": 5.67,
+  "rule": "off_path",
+  "region_t": 5.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 20.2,
+  "intervention_t": 1.8,
+  "rule": "off_path",
+  "region_t": 1.8,
+  "approach_t": 11.47
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 2,
+  "kind": "knock",
+  "failure_t": 12.2,
+  "intervention_t": 12.2,
+  "rule": "none",
+  "region_t": 12.2,
+  "approach_t": 2.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 3,
+  "kind": "release",
+  "failure_t": 17.0,
+  "intervention_t": 17.0,
+  "rule": "none",
+  "region_t": 17.0,
+  "approach_t": 15.73,
+  "plan_t": 17.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 6.73,
+  "intervention_t": 3.07,
+  "rule": "nearer_object",
+  "region_t": 6.73,
+  "approach_t": 1.0,
+  "nearer_t": 3.07
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 6.73,
+  "intervention_t": 2.47,
+  "rule": "off_path",
+  "region_t": 2.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s3",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 8.33,
+  "intervention_t": 6.07,
+  "rule": "off_path",
+  "region_t": 6.07,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 13.33,
+  "intervention_t": 5.67,
+  "rule": "off_path",
+  "region_t": 5.67,
+  "approach_t": 5.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 1,
+  "kind": "slip",
+  "failure_t": 16.07,
+  "intervention_t": 16.07,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 19.0,
+  "intervention_t": 7.2,
+  "rule": "off_path",
+  "region_t": 7.2,
+  "approach_t": 15.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 14.33,
+  "intervention_t": 6.0,
+  "rule": "off_path",
+  "region_t": 6.0,
+  "approach_t": 4.2
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 4.67,
+  "intervention_t": 3.2,
+  "rule": "nearer_object",
+  "region_t": 4.67,
+  "approach_t": 1.0,
+  "nearer_t": 3.2
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 7.93,
+  "intervention_t": 7.33,
+  "rule": "off_path",
+  "region_t": 7.33,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 15.33,
+  "intervention_t": 7.47,
+  "rule": "off_path",
+  "region_t": 7.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 8,
+  "kind": "release",
+  "failure_t": 17.8,
+  "intervention_t": 17.8,
+  "rule": "none",
+  "region_t": 17.8,
+  "approach_t": 9.67,
+  "plan_t": 17.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 9,
+  "kind": "release",
+  "failure_t": 16.0,
+  "intervention_t": 15.33,
+  "rule": "planned_open",
+  "region_t": 16.0,
+  "approach_t": 11.93,
+  "plan_t": 15.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 2.67,
+  "intervention_t": 2.2,
+  "rule": "nearer_object",
+  "region_t": 2.67,
+  "approach_t": 1.0,
+  "nearer_t": 2.2
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 11,
+  "kind": "wrong_object",
+  "failure_t": 9.0,
+  "intervention_t": 2.27,
+  "rule": "off_path",
+  "region_t": 2.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s4",
+  "run": 14,
+  "kind": "knock",
+  "failure_t": 7.8,
+  "intervention_t": 7.8,
+  "rule": "none",
+  "region_t": 7.8,
+  "approach_t": 1.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 14.0,
+  "intervention_t": 2.93,
+  "rule": "off_path",
+  "region_t": 2.93,
+  "approach_t": 8.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 20.0,
+  "intervention_t": 19.8,
+  "rule": "off_path",
+  "region_t": 19.8,
+  "approach_t": 11.6
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 23.67,
+  "intervention_t": 6.0,
+  "rule": "off_path",
+  "region_t": 6.0,
+  "approach_t": 3.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 6.27,
+  "intervention_t": 5.27,
+  "rule": "nearer_object",
+  "region_t": 6.27,
+  "approach_t": 1.0,
+  "nearer_t": 5.27
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 9.6,
+  "intervention_t": 3.07,
+  "rule": "off_path",
+  "region_t": 3.07,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 5.8,
+  "intervention_t": 5.0,
+  "rule": "off_path",
+  "region_t": 5.0,
+  "approach_t": 2.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 6,
+  "kind": "slip",
+  "failure_t": 22.33,
+  "intervention_t": 22.33,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 9.33,
+  "intervention_t": 4.27,
+  "rule": "off_path",
+  "region_t": 4.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s5",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 7.27,
+  "intervention_t": 5.4,
+  "rule": "nearer_object",
+  "region_t": 7.27,
+  "approach_t": 2.13,
+  "nearer_t": 5.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 15.8,
+  "intervention_t": 9.47,
+  "rule": "off_path",
+  "region_t": 9.47,
+  "approach_t": 9.07
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 16.0,
+  "intervention_t": 16.0,
+  "rule": "none",
+  "region_t": 16.0,
+  "approach_t": 14.6,
+  "plan_t": 16.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 7.47,
+  "intervention_t": 1.67,
+  "rule": "off_path",
+  "region_t": 1.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 9.33,
+  "intervention_t": 8.53,
+  "rule": "nearer_object",
+  "region_t": 9.33,
+  "approach_t": 5.6,
+  "nearer_t": 8.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 6,
+  "kind": "release",
+  "failure_t": 13.67,
+  "intervention_t": 13.67,
+  "rule": "none",
+  "region_t": 13.67,
+  "approach_t": 12.93,
+  "plan_t": 13.67
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 8,
+  "kind": "release",
+  "failure_t": 19.0,
+  "intervention_t": 18.33,
+  "rule": "planned_open",
+  "region_t": 19.0,
+  "approach_t": 11.93,
+  "plan_t": 18.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 9,
+  "kind": "slip",
+  "failure_t": 48.13,
+  "intervention_t": 48.13,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 14.4,
+  "intervention_t": 1.47,
+  "rule": "off_path",
+  "region_t": 1.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 11,
+  "kind": "release",
+  "failure_t": 30.73,
+  "intervention_t": 30.73,
+  "rule": "none",
+  "region_t": 30.73,
+  "approach_t": 29.93,
+  "plan_t": 30.73
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 12,
+  "kind": "wrong_object",
+  "failure_t": 22.33,
+  "intervention_t": 21.07,
+  "rule": "nearer_object",
+  "region_t": 22.33,
+  "approach_t": 20.53,
+  "nearer_t": 21.07
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 6.0,
+  "intervention_t": 1.4,
+  "rule": "off_path",
+  "region_t": 1.4,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s6",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 14.4,
+  "intervention_t": 3.47,
+  "rule": "off_path",
+  "region_t": 3.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 3.0,
+  "intervention_t": 2.4,
+  "rule": "nearer_object",
+  "region_t": 3.0,
+  "approach_t": 1.0,
+  "nearer_t": 2.4
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 1,
+  "kind": "release",
+  "failure_t": 13.8,
+  "intervention_t": 13.8,
+  "rule": "none",
+  "region_t": 13.8,
+  "approach_t": 9.93,
+  "plan_t": 13.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 3,
+  "kind": "release",
+  "failure_t": 35.0,
+  "intervention_t": 35.0,
+  "rule": "none",
+  "region_t": 35.0,
+  "approach_t": 26.93,
+  "plan_t": 35.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 4,
+  "kind": "knock",
+  "failure_t": 6.73,
+  "intervention_t": 6.73,
+  "rule": "none",
+  "region_t": 6.73,
+  "approach_t": 1.07
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 10.8,
+  "intervention_t": 4.13,
+  "rule": "off_path",
+  "region_t": 4.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 6,
+  "kind": "release",
+  "failure_t": 23.6,
+  "intervention_t": 23.6,
+  "rule": "none",
+  "region_t": 23.6,
+  "approach_t": 22.93,
+  "plan_t": 23.6
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 6.2,
+  "intervention_t": 2.13,
+  "rule": "off_path",
+  "region_t": 2.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 12,
+  "kind": "slip",
+  "failure_t": 29.0,
+  "intervention_t": 29.0,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 13,
+  "kind": "knock",
+  "failure_t": 33.53,
+  "intervention_t": 33.53,
+  "rule": "none",
+  "region_t": 33.53,
+  "approach_t": 29.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s7",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 9.53,
+  "intervention_t": 3.67,
+  "rule": "off_path",
+  "region_t": 3.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 12.73,
+  "intervention_t": 6.2,
+  "rule": "off_path",
+  "region_t": 6.2,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 1,
+  "kind": "knock",
+  "failure_t": 20.0,
+  "intervention_t": 20.0,
+  "rule": "none",
+  "region_t": 20.0,
+  "approach_t": 4.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 2,
+  "kind": "slip",
+  "failure_t": 25.33,
+  "intervention_t": 25.33,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 9.4,
+  "intervention_t": 3.67,
+  "rule": "off_path",
+  "region_t": 3.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 9,
+  "kind": "knock",
+  "failure_t": 28.73,
+  "intervention_t": 28.73,
+  "rule": "none",
+  "region_t": 28.73,
+  "approach_t": 27.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 13,
+  "kind": "slip",
+  "failure_t": 20.27,
+  "intervention_t": 20.27,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s8",
+  "run": 14,
+  "kind": "release",
+  "failure_t": 9.0,
+  "intervention_t": 9.0,
+  "rule": "none",
+  "region_t": 9.0,
+  "approach_t": 7.87,
+  "plan_t": 9.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 8.6,
+  "intervention_t": 3.47,
+  "rule": "off_path",
+  "region_t": 3.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 6.47,
+  "intervention_t": 2.93,
+  "rule": "off_path",
+  "region_t": 2.93,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 4,
+  "kind": "release",
+  "failure_t": 40.8,
+  "intervention_t": 40.8,
+  "rule": "none",
+  "region_t": 40.8,
+  "approach_t": 39.93,
+  "plan_t": 40.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 7,
+  "kind": "knock",
+  "failure_t": 9.53,
+  "intervention_t": 9.53,
+  "rule": "none",
+  "region_t": 9.53,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 9,
+  "kind": "slip",
+  "failure_t": 14.07,
+  "intervention_t": 14.07,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 7.0,
+  "intervention_t": 1.67,
+  "rule": "off_path",
+  "region_t": 1.67,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 12,
+  "kind": "slip",
+  "failure_t": 28.47,
+  "intervention_t": 28.47,
+  "rule": "none"
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 13,
+  "kind": "wrong_object",
+  "failure_t": 10.0,
+  "intervention_t": 6.33,
+  "rule": "nearer_object",
+  "region_t": 10.0,
+  "approach_t": 3.87,
+  "nearer_t": 6.33
+ },
+ {
+  "folder": "CannedFoodInBinTask_s9",
+  "run": 14,
+  "kind": "wrong_object",
+  "failure_t": 6.33,
+  "intervention_t": 4.33,
+  "rule": "off_path",
+  "region_t": 4.33,
+  "approach_t": 1.0
+ }
+]

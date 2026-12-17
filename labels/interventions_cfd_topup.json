@@ -1,0 +1,206 @@
+[
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 1,
+  "kind": "wrong_object",
+  "failure_t": 6.67,
+  "intervention_t": 2.87,
+  "rule": "off_path",
+  "region_t": 2.87,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 3,
+  "kind": "knock",
+  "failure_t": 23.07,
+  "intervention_t": 23.07,
+  "rule": "none",
+  "region_t": 23.07,
+  "approach_t": 18.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 8.2,
+  "intervention_t": 3.27,
+  "rule": "off_path",
+  "region_t": 3.27,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 8.33,
+  "intervention_t": 4.8,
+  "rule": "off_path",
+  "region_t": 4.8,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 9,
+  "kind": "wrong_object",
+  "failure_t": 6.67,
+  "intervention_t": 1.8,
+  "rule": "off_path",
+  "region_t": 1.8,
+  "approach_t": 5.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s201",
+  "run": 10,
+  "kind": "wrong_object",
+  "failure_t": 28.8,
+  "intervention_t": 5.6,
+  "rule": "nearer_object",
+  "region_t": 28.8,
+  "approach_t": 16.93,
+  "nearer_t": 5.6
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 12.67,
+  "intervention_t": 2.47,
+  "rule": "off_path",
+  "region_t": 2.47,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 4.73,
+  "intervention_t": 3.53,
+  "rule": "nearer_object",
+  "region_t": 4.73,
+  "approach_t": 1.0,
+  "nearer_t": 3.53
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 3,
+  "kind": "wrong_object",
+  "failure_t": 8.4,
+  "intervention_t": 4.6,
+  "rule": "off_path",
+  "region_t": 4.6,
+  "approach_t": 1.13
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 5.0,
+  "intervention_t": 1.53,
+  "rule": "off_path",
+  "region_t": 1.53,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 5.93,
+  "intervention_t": 3.13,
+  "rule": "off_path",
+  "region_t": 3.13,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 9.67,
+  "intervention_t": 5.07,
+  "rule": "off_path",
+  "region_t": 5.07,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s202",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 9.8,
+  "intervention_t": 3.4,
+  "rule": "off_path",
+  "region_t": 3.4,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 0,
+  "kind": "wrong_object",
+  "failure_t": 6.0,
+  "intervention_t": 1.53,
+  "rule": "off_path",
+  "region_t": 1.53,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 2,
+  "kind": "wrong_object",
+  "failure_t": 8.53,
+  "intervention_t": 3.07,
+  "rule": "off_path",
+  "region_t": 3.07,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 4,
+  "kind": "wrong_object",
+  "failure_t": 20.67,
+  "intervention_t": 7.87,
+  "rule": "off_path",
+  "region_t": 7.87,
+  "approach_t": 11.93
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 5,
+  "kind": "wrong_object",
+  "failure_t": 6.2,
+  "intervention_t": 1.73,
+  "rule": "off_path",
+  "region_t": 1.73,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 6,
+  "kind": "wrong_object",
+  "failure_t": 10.33,
+  "intervention_t": 3.8,
+  "rule": "nearer_object",
+  "region_t": 10.33,
+  "approach_t": 1.0,
+  "nearer_t": 3.8
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 7,
+  "kind": "wrong_object",
+  "failure_t": 11.47,
+  "intervention_t": 5.93,
+  "rule": "off_path",
+  "region_t": 5.93,
+  "approach_t": 1.0
+ },
+ {
+  "folder": "CannedFoodInBinTask_s203",
+  "run": 8,
+  "kind": "wrong_object",
+  "failure_t": 6.33,
+  "intervention_t": 3.13,
+  "rule": "nearer_object",
+  "region_t": 6.33,
+  "approach_t": 1.2,
+  "nearer_t": 3.13
+ }
+]
